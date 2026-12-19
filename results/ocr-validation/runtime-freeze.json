@@ -1,0 +1,5 @@
+{
+  "runtime_sha256": "df6887ed7417240ed75ddf80a75c4dc2ede7b8c58c6296f1a97f1b74be66a0ad",
+  "status": "Frozen before selecting the fresh report or observing its OCR output.",
+  "scope": "OCR recovery plus BM25 deterministic questions; fresh report labels will be visually transcribed before inference."
+}

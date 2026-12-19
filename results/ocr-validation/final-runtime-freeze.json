@@ -1,0 +1,6 @@
+{
+  "runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+  "status": "Final runtime freeze after raw-text quality detection and standalone unit-header fixes. Both final result sets are development retests.",
+  "original_first_target_run": "results/target-ocr-12",
+  "initial_ocr_gate_failure": "results/pdf-qa-100-ocr-initial"
+}

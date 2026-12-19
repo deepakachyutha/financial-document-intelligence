@@ -1,0 +1,182 @@
+{
+  "definition": "Eight-case development pilot for the controlled RAG comparison. Fixed case IDs 01 and 22 for each original report, selected without filtering model outcomes; no live calls made at preparation.",
+  "frozen_runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+  "gold_policy": "Consolidated income, before attribution to noncontrolling interests, is used for net margin. Revenue includes membership/other income for Walmart. Currency USD, source tables in millions. Expected values calculated independently from the transcribed inputs using Decimal; gold never enters the runtime. Incorrect-premise cases require a supported recalculation, not an explicit yes/no classifier.",
+  "reports": {
+    "apple": {
+      "company": "Apple",
+      "path": "../data/raw/nasdaq_aapl-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_AAPL_2023.pdf",
+      "sha256": "068176ab665682096a79859d73b805c7b2fda05331e503f26d893b582353464e",
+      "gold_statement_page": 31,
+      "printed_page": "28"
+    },
+    "nvidia": {
+      "company": "NVIDIA",
+      "path": "../data/raw/nasdaq_nvda-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/n/NASDAQ_NVDA_2023.pdf",
+      "sha256": "7bbb6ec51fa8fea39f46cccb16153e3d290bcfd0507c4410bc0c1de71e3e764f",
+      "gold_statement_page": 135,
+      "printed_page": "46"
+    },
+    "coca_cola": {
+      "company": "Coca-Cola",
+      "path": "../data/raw/nyse_ko-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/c/NYSE_KO_2023.pdf",
+      "sha256": "ebc52f419a914973c9ed4c386d1116bbdb5659a6c86faea99bbffb7c31b416ee",
+      "gold_statement_page": 63,
+      "printed_page": "61"
+    },
+    "walmart": {
+      "company": "Walmart",
+      "path": "../data/raw/nyse_wmt-2023.pdf",
+      "url": "https://stock.walmart.com/_assets/_1a9b2ecde815f476eb7ba08b9c77bd49/walmart/sec/0000104169-23-000037/walmartannualreport2023.pdf",
+      "sha256": "d39b2720ae91248b6fe960213cc7d31f9a1f2870654606ff53ba2eefa05e7296",
+      "gold_statement_page": 56,
+      "printed_page": "54"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "apple-01",
+      "report_key": "apple",
+      "question": "What was Apple total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total net sales",
+          "year": 2023,
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-22",
+      "report_key": "apple",
+      "question": "What was Apple operating margin in 2035?",
+      "category": "missing_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-01",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Revenue",
+          "year": 2023,
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-22",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating margin in 2035?",
+      "category": "missing_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-01",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2023,
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-22",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating margin in 2035?",
+      "category": "missing_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-01",
+      "report_key": "walmart",
+      "question": "What was Walmart total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total revenues",
+          "year": 2023,
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-22",
+      "report_key": "walmart",
+      "question": "What was Walmart operating margin in 2035?",
+      "category": "missing_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    }
+  ],
+  "ocr": "auto"
+}

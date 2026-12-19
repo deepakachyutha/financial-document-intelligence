@@ -1,0 +1,89 @@
+{
+  "health": {
+    "status": "ready",
+    "version": "0.2.0",
+    "llm_enabled": false,
+    "dense_enabled": false,
+    "reranker_enabled": false
+  },
+  "corpus_fingerprint": "da5e9feb397ac2b02e2e17dacf45fb3c2f9c5ae8ababf803ccc307cb3e690c1f",
+  "question": "What was Microsoft's operating margin in 2023, how did it change from 2022, and what financial statement figures support that calculation?",
+  "negative_development_cases": {
+    "missing_year": {
+      "question": "What was Microsoft operating margin in 2030?",
+      "status": "insufficient_evidence",
+      "message": "No supported consolidated operating income for 2030 was retrieved."
+    },
+    "wrong_company": {
+      "question": "What was Apple's operating margin in 2023?",
+      "status": "needs_clarification",
+      "message": "The company in the question does not match the selected report."
+    },
+    "unsupported_segment": {
+      "question": "What was Microsoft Azure operating margin in 2023?",
+      "status": "unsupported_question",
+      "message": "This local planner supports annual consolidated figures, not segments, adjusted figures, quarters or forecasts."
+    },
+    "missing_period": {
+      "question": "What was Microsoft operating margin?",
+      "status": "needs_clarification",
+      "message": "Specify one fiscal year, or two fiscal years to compare."
+    }
+  },
+  "pdf_hash_verified": "3c318819680126f6817c2fbb3b8ffa7c01eae31dcfea7e174406e4fa70a5cf29",
+  "p50_ms": 6.727396001224406,
+  "p95_ms": 7.830056243983563,
+  "latencies_ms": [
+    6.531457998789847,
+    6.1011670040898025,
+    6.5695419907569885,
+    6.333333003567532,
+    45.48891697777435,
+    7.75587500538677,
+    6.93995799520053,
+    6.304042006377131,
+    8.033250021981075,
+    7.261375023517758,
+    6.736250012181699,
+    5.907749990001321,
+    6.049957999493927,
+    6.129999994300306,
+    6.6640410223044455,
+    5.86258401744999,
+    6.098790996475145,
+    6.532874976983294,
+    6.558208988280967,
+    7.436958985636011,
+    6.741958000930026,
+    6.982499995501712,
+    6.796208006562665,
+    6.687124987365678,
+    7.5305420032236725,
+    6.996375013841316,
+    6.917749997228384,
+    6.4468340133316815,
+    6.66016701143235,
+    7.890749984653667,
+    6.932874995982274,
+    6.981999991694465,
+    7.634415989741683,
+    7.050082989735529,
+    6.61920799757354,
+    6.389249989297241,
+    6.594209000468254,
+    7.323541009100154,
+    7.085457997163758,
+    6.741333985701203,
+    6.447624997235835,
+    6.521667004562914,
+    6.889249983942136,
+    6.9040410162415355,
+    6.301457993686199,
+    7.604541984619573,
+    6.453582987887785,
+    6.718541990267113,
+    7.180916989455,
+    6.5847079968079925
+  ],
+  "latency_scope": "50 sequential localhost HTTP requests, same development question, warm BM25 + deterministic planner; excludes startup, ingestion and model/API calls"
+}

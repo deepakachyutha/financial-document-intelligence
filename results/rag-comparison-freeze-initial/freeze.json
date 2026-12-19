@@ -1,0 +1,5 @@
+{
+  "experiment_sha256": "dfa5e3efea7e9ca7bb763288d1ca6a44ccaad5f885e6fcdf643fcc84459f53b5",
+  "archive_sha256": "863ba5c859569d4c6709a2b7a399a03c616c44ac6cd72b5b11ac56722f54aed2",
+  "status": "Prepared and mock-tested only; zero live runtime model calls. Inference runtime unchanged."
+}

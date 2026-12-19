@@ -1,0 +1,3085 @@
+{
+  "definition": "100 template-authored end-to-end PDF questions across four companies not used to tune the Microsoft development demo. Labels transcribed by the coding agent from visually inspected income-statement pages before running inference. 84 answerable cases (including four incorrect-premise recalculations), 16 negative cases. This is a small, correlated engineering holdout, not an independently audited or representative financial-QA benchmark. No runtime changes after freezing this manifest.",
+  "frozen_runtime_sha256": "c6e237d3cbdab6cb233e86b49288a6570ea1e11ccaf194b61a3c1620a7c81008",
+  "gold_policy": "Consolidated income, before attribution to noncontrolling interests, is used for net margin. Revenue includes membership/other income for Walmart. Currency USD, source tables in millions. Expected values calculated independently from the transcribed inputs using Decimal; gold never enters the runtime. Incorrect-premise cases require a supported recalculation, not an explicit yes/no classifier.",
+  "reports": {
+    "apple": {
+      "company": "Apple",
+      "path": "../data/raw/nasdaq_aapl-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_AAPL_2023.pdf",
+      "sha256": "068176ab665682096a79859d73b805c7b2fda05331e503f26d893b582353464e",
+      "gold_statement_page": 31,
+      "printed_page": "28"
+    },
+    "nvidia": {
+      "company": "NVIDIA",
+      "path": "../data/raw/nasdaq_nvda-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/n/NASDAQ_NVDA_2023.pdf",
+      "sha256": "7bbb6ec51fa8fea39f46cccb16153e3d290bcfd0507c4410bc0c1de71e3e764f",
+      "gold_statement_page": 135,
+      "printed_page": "46"
+    },
+    "coca_cola": {
+      "company": "Coca-Cola",
+      "path": "../data/raw/nyse_ko-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/c/NYSE_KO_2023.pdf",
+      "sha256": "ebc52f419a914973c9ed4c386d1116bbdb5659a6c86faea99bbffb7c31b416ee",
+      "gold_statement_page": 63,
+      "printed_page": "61"
+    },
+    "walmart": {
+      "company": "Walmart",
+      "path": "../data/raw/nyse_wmt-2023.pdf",
+      "url": "https://stock.walmart.com/_assets/_1a9b2ecde815f476eb7ba08b9c77bd49/walmart/sec/0000104169-23-000037/walmartannualreport2023.pdf",
+      "sha256": "d39b2720ae91248b6fe960213cc7d31f9a1f2870654606ff53ba2eefa05e7296",
+      "gold_statement_page": 56,
+      "printed_page": "54"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "apple-01",
+      "report_key": "apple",
+      "question": "What was Apple total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total net sales",
+          "year": 2023,
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-02",
+      "report_key": "apple",
+      "question": "What was Apple total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total net sales",
+          "year": 2022,
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-03",
+      "report_key": "apple",
+      "question": "What was Apple total revenue in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "365817000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total net sales",
+          "year": 2021,
+          "value": "365817000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-04",
+      "report_key": "apple",
+      "question": "What was Apple operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "114301000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "114301000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-05",
+      "report_key": "apple",
+      "question": "What was Apple operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "119437000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "119437000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-06",
+      "report_key": "apple",
+      "question": "What was Apple operating income in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "108949000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2021,
+          "value": "108949000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-07",
+      "report_key": "apple",
+      "question": "What was Apple consolidated net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "96995000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2023,
+          "value": "96995000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-08",
+      "report_key": "apple",
+      "question": "What was Apple consolidated net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "99803000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2022,
+          "value": "99803000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-09",
+      "report_key": "apple",
+      "question": "What was Apple consolidated net income in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "94680000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2021,
+          "value": "94680000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-10",
+      "report_key": "apple",
+      "question": "What was Apple operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "29.82141226502472050823799522548495245053",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "114301000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2023,
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-11",
+      "report_key": "apple",
+      "question": "What was Apple operating margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "30.28874439552859548396258951938487756386",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "119437000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2022,
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-12",
+      "report_key": "apple",
+      "question": "What was Apple operating margin in 2021?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "29.78237752756159500515284964886814992196",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2021,
+          "value": "108949000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2021,
+          "value": "365817000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-13",
+      "report_key": "apple",
+      "question": "What was Apple net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "25.30623426432028386187823682116440768619",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2023,
+          "value": "96995000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2023,
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-14",
+      "report_key": "apple",
+      "question": "What was Apple net margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "25.30964070519973220263334077214907386744",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2022,
+          "value": "99803000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2022,
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-15",
+      "report_key": "apple",
+      "question": "What was Apple net margin in 2021?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "25.88179335569424056290440302118272250880",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2021,
+          "value": "94680000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2021,
+          "value": "365817000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-16",
+      "report_key": "apple",
+      "question": "What was Apple revenue growth from 2022 to 2023?",
+      "category": "revenue_growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "-2.800460530319936702440607818871599277759",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total net sales",
+          "year": 2023,
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2022,
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-17",
+      "report_key": "apple",
+      "question": "What was Apple revenue growth from 2021 to 2022?",
+      "category": "revenue_growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "365817000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "7.793787604184605964184277931315384468190",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total net sales",
+          "year": 2022,
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2021,
+          "value": "365817000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-18",
+      "report_key": "apple",
+      "question": "What was Apple operating margin in 2023 compared with 2022?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "29.82141226502472050823799522548495245053",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "30.28874439552859548396258951938487756386",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.46733213050387497572459429389992511333",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "114301000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2023,
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "119437000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2022,
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-19",
+      "report_key": "apple",
+      "question": "What was Apple operating margin in 2022 compared with 2021?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "30.28874439552859548396258951938487756386",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "29.78237752756159500515284964886814992196",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "0.50636686796700047880973987051672764190",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "119437000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2022,
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Operating income",
+          "year": 2021,
+          "value": "108949000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2021,
+          "value": "365817000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-20",
+      "report_key": "apple",
+      "question": "What was Apple net margin in 2023 compared with 2022?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "25.30623426432028386187823682116440768619",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "25.30964070519973220263334077214907386744",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.00340644087944834075510395098466618125",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2023,
+          "value": "96995000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2023,
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Net income",
+          "year": 2022,
+          "value": "99803000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2022,
+          "value": "394328000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-21",
+      "report_key": "apple",
+      "question": "Was Apple's operating margin 99 percent in 2023?",
+      "category": "incorrect_premise",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "29.82141226502472050823799522548495245053",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "114301000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        },
+        {
+          "metric": "Total net sales",
+          "year": 2023,
+          "value": "383285000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 31
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-22",
+      "report_key": "apple",
+      "question": "What was Apple operating margin in 2035?",
+      "category": "missing_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-23",
+      "report_key": "apple",
+      "question": "What was Contoso's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-24",
+      "report_key": "apple",
+      "question": "What was Apple operating margin?",
+      "category": "missing_period",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "apple-25",
+      "report_key": "apple",
+      "question": "What was Apple operating margin in 2023?",
+      "category": "missing_statement_page",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        31
+      ]
+    },
+    {
+      "case_id": "nvidia-01",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Revenue",
+          "year": 2023,
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-02",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Revenue",
+          "year": 2022,
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-03",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA total revenue in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "16675000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Revenue",
+          "year": 2021,
+          "value": "16675000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-04",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "4224000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Income from operations",
+          "year": 2023,
+          "value": "4224000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-05",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "10041000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Income from operations",
+          "year": 2022,
+          "value": "10041000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-06",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating income in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "4532000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Income from operations",
+          "year": 2021,
+          "value": "4532000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-07",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA consolidated net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "4368000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2023,
+          "value": "4368000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-08",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA consolidated net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "9752000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2022,
+          "value": "9752000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-09",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA consolidated net income in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "4332000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2021,
+          "value": "4332000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-10",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "15.65952398606065099725661748350263216431",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Income from operations",
+          "year": 2023,
+          "value": "4224000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2023,
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-11",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "37.30772088875678085754625845284981793862",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Income from operations",
+          "year": 2022,
+          "value": "10041000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2022,
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-12",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating margin in 2021?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "27.17841079460269865067466266866566716642",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Income from operations",
+          "year": 2021,
+          "value": "4532000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2021,
+          "value": "16675000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-13",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "16.19337139467635500852672944316749462445",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2023,
+          "value": "4368000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2023,
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-14",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA net margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "36.23393029649996284461618488518986401130",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2022,
+          "value": "9752000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2022,
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-15",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA net margin in 2021?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "25.97901049475262368815592203898050974513",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2021,
+          "value": "4332000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2021,
+          "value": "16675000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-16",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA revenue growth from 2022 to 2023?",
+      "category": "revenue_growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "0.2229323028906888608159322285799212305863",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Revenue",
+          "year": 2023,
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2022,
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-17",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA revenue growth from 2021 to 2022?",
+      "category": "revenue_growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "16675000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "61.40329835082458770614692653673163418291",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Revenue",
+          "year": 2022,
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2021,
+          "value": "16675000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-18",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating margin in 2023 compared with 2022?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "15.65952398606065099725661748350263216431",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "37.30772088875678085754625845284981793862",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-21.64819690269612986028964096934718577431",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Income from operations",
+          "year": 2023,
+          "value": "4224000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2023,
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Income from operations",
+          "year": 2022,
+          "value": "10041000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2022,
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-19",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating margin in 2022 compared with 2021?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "37.30772088875678085754625845284981793862",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "27.17841079460269865067466266866566716642",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "10.12931009415408220687159578418415077220",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Income from operations",
+          "year": 2022,
+          "value": "10041000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2022,
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Income from operations",
+          "year": 2021,
+          "value": "4532000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2021,
+          "value": "16675000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-20",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA net margin in 2023 compared with 2022?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "16.19337139467635500852672944316749462445",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "36.23393029649996284461618488518986401130",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-20.04055890182360783608945544202236938685",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net income",
+          "year": 2023,
+          "value": "4368000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2023,
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Net income",
+          "year": 2022,
+          "value": "9752000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2022,
+          "value": "26914000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-21",
+      "report_key": "nvidia",
+      "question": "Was NVIDIA's operating margin 99 percent in 2023?",
+      "category": "incorrect_premise",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "15.65952398606065099725661748350263216431",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Income from operations",
+          "year": 2023,
+          "value": "4224000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        },
+        {
+          "metric": "Revenue",
+          "year": 2023,
+          "value": "26974000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 135
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-22",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating margin in 2035?",
+      "category": "missing_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-23",
+      "report_key": "nvidia",
+      "question": "What was Contoso's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-24",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating margin?",
+      "category": "missing_period",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "nvidia-25",
+      "report_key": "nvidia",
+      "question": "What was NVIDIA operating margin in 2023?",
+      "category": "missing_statement_page",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        135
+      ]
+    },
+    {
+      "case_id": "coca_cola-01",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2023,
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-02",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2022,
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-03",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola total revenue in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "38655000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2021,
+          "value": "38655000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-04",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "11311000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating Income",
+          "year": 2023,
+          "value": "11311000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-05",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "10909000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating Income",
+          "year": 2022,
+          "value": "10909000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-06",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating income in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "10308000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating Income",
+          "year": 2021,
+          "value": "10308000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-07",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola consolidated net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "10703000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated Net Income",
+          "year": 2023,
+          "value": "10703000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-08",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola consolidated net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "9571000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated Net Income",
+          "year": 2022,
+          "value": "9571000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-09",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola consolidated net income in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "9804000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated Net Income",
+          "year": 2021,
+          "value": "9804000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-10",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "24.72133583948944354591948244962189098221",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating Income",
+          "year": 2023,
+          "value": "11311000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2023,
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-11",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "25.36740768300623197842061203608966607757",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating Income",
+          "year": 2022,
+          "value": "10909000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2022,
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-12",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating margin in 2021?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "26.66666666666666666666666666666666666667",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating Income",
+          "year": 2021,
+          "value": "10308000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2021,
+          "value": "38655000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-13",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "23.39249027407439786685317130742667307776",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated Net Income",
+          "year": 2023,
+          "value": "10703000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2023,
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-14",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola net margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "22.25606920286484978141568226211515207888",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated Net Income",
+          "year": 2022,
+          "value": "9571000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2022,
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-15",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola net margin in 2021?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "25.36282499029879705083430345362824990299",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated Net Income",
+          "year": 2021,
+          "value": "9804000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2021,
+          "value": "38655000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-16",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola revenue growth from 2022 to 2023?",
+      "category": "revenue_growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "6.394753976374290763649893033206213375500",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2023,
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2022,
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-17",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola revenue growth from 2021 to 2022?",
+      "category": "revenue_growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "38655000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "11.25080843357909714137886431250808433579",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2022,
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2021,
+          "value": "38655000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-18",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating margin in 2023 compared with 2022?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "24.72133583948944354591948244962189098221",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "25.36740768300623197842061203608966607757",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.64607184351678843250112958646777509536",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating Income",
+          "year": 2023,
+          "value": "11311000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2023,
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Operating Income",
+          "year": 2022,
+          "value": "10909000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2022,
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-19",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating margin in 2022 compared with 2021?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "25.36740768300623197842061203608966607757",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "26.66666666666666666666666666666666666667",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-1.29925898366043468824605463057700058910",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating Income",
+          "year": 2022,
+          "value": "10909000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2022,
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Operating Income",
+          "year": 2021,
+          "value": "10308000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2021,
+          "value": "38655000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-20",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola net margin in 2023 compared with 2022?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "23.39249027407439786685317130742667307776",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "22.25606920286484978141568226211515207888",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "1.13642107120954808543748904531152099888",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated Net Income",
+          "year": 2023,
+          "value": "10703000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2023,
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Consolidated Net Income",
+          "year": 2022,
+          "value": "9571000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2022,
+          "value": "43004000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-21",
+      "report_key": "coca_cola",
+      "question": "Was Coca-Cola's operating margin 99 percent in 2023?",
+      "category": "incorrect_premise",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "24.72133583948944354591948244962189098221",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating Income",
+          "year": 2023,
+          "value": "11311000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        },
+        {
+          "metric": "Net Operating Revenues",
+          "year": 2023,
+          "value": "45754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 63
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-22",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating margin in 2035?",
+      "category": "missing_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-23",
+      "report_key": "coca_cola",
+      "question": "What was Contoso's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-24",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating margin?",
+      "category": "missing_period",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "coca_cola-25",
+      "report_key": "coca_cola",
+      "question": "What was Coca-Cola operating margin in 2023?",
+      "category": "missing_statement_page",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        63
+      ]
+    },
+    {
+      "case_id": "walmart-01",
+      "report_key": "walmart",
+      "question": "What was Walmart total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total revenues",
+          "year": 2023,
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-02",
+      "report_key": "walmart",
+      "question": "What was Walmart total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total revenues",
+          "year": 2022,
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-03",
+      "report_key": "walmart",
+      "question": "What was Walmart total revenue in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "559151000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total revenues",
+          "year": 2021,
+          "value": "559151000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-04",
+      "report_key": "walmart",
+      "question": "What was Walmart operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "20428000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "20428000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-05",
+      "report_key": "walmart",
+      "question": "What was Walmart operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "25942000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "25942000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-06",
+      "report_key": "walmart",
+      "question": "What was Walmart operating income in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "22548000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2021,
+          "value": "22548000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-07",
+      "report_key": "walmart",
+      "question": "What was Walmart consolidated net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "11292000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated net income",
+          "year": 2023,
+          "value": "11292000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-08",
+      "report_key": "walmart",
+      "question": "What was Walmart consolidated net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "13940000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated net income",
+          "year": 2022,
+          "value": "13940000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-09",
+      "report_key": "walmart",
+      "question": "What was Walmart consolidated net income in 2021?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "13706000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated net income",
+          "year": 2021,
+          "value": "13706000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-10",
+      "report_key": "walmart",
+      "question": "What was Walmart operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.341790871420882757582747276656376934641",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "20428000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2023,
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-11",
+      "report_key": "walmart",
+      "question": "What was Walmart operating margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "4.529344186160201412822957150888514091565",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "25942000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2022,
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-12",
+      "report_key": "walmart",
+      "question": "What was Walmart operating margin in 2021?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "4.032542193432543266487943328367471398603",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2021,
+          "value": "22548000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2021,
+          "value": "559151000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-13",
+      "report_key": "walmart",
+      "question": "What was Walmart net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "1.847244102216791075906813307617182707361",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated net income",
+          "year": 2023,
+          "value": "11292000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2023,
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-14",
+      "report_key": "walmart",
+      "question": "What was Walmart net margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "2.433854674083463406628325598773644531509",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated net income",
+          "year": 2022,
+          "value": "13940000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2022,
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-15",
+      "report_key": "walmart",
+      "question": "What was Walmart net margin in 2021?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "2.451216218874686801955106938912744500144",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated net income",
+          "year": 2021,
+          "value": "13706000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2021,
+          "value": "559151000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-16",
+      "report_key": "walmart",
+      "question": "What was Walmart revenue growth from 2022 to 2023?",
+      "category": "revenue_growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "6.728019359096575493143653296179511622791",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total revenues",
+          "year": 2023,
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2022,
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-17",
+      "report_key": "walmart",
+      "question": "What was Walmart revenue growth from 2021 to 2022?",
+      "category": "revenue_growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "559151000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "2.432795434506957870056567903839928749121",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total revenues",
+          "year": 2022,
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2021,
+          "value": "559151000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-18",
+      "report_key": "walmart",
+      "question": "What was Walmart operating margin in 2023 compared with 2022?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.341790871420882757582747276656376934641",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "4.529344186160201412822957150888514091565",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-1.187553314739318655240209874232137156924",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "20428000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2023,
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "25942000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2022,
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-19",
+      "report_key": "walmart",
+      "question": "What was Walmart operating margin in 2022 compared with 2021?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "4.529344186160201412822957150888514091565",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "4.032542193432543266487943328367471398603",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "0.496801992727658146335013822521042692962",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "25942000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2022,
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Operating income",
+          "year": 2021,
+          "value": "22548000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2021,
+          "value": "559151000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-20",
+      "report_key": "walmart",
+      "question": "What was Walmart net margin in 2023 compared with 2022?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "1.847244102216791075906813307617182707361",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "2.433854674083463406628325598773644531509",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.586610571866672330721512291156461824148",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Consolidated net income",
+          "year": 2023,
+          "value": "11292000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2023,
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Consolidated net income",
+          "year": 2022,
+          "value": "13940000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2022,
+          "value": "572754000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-21",
+      "report_key": "walmart",
+      "question": "Was Walmart's operating margin 99 percent in 2023?",
+      "category": "incorrect_premise",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.341790871420882757582747276656376934641",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "20428000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        },
+        {
+          "metric": "Total revenues",
+          "year": 2023,
+          "value": "611289000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 56
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-22",
+      "report_key": "walmart",
+      "question": "What was Walmart operating margin in 2035?",
+      "category": "missing_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-23",
+      "report_key": "walmart",
+      "question": "What was Contoso's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-24",
+      "report_key": "walmart",
+      "question": "What was Walmart operating margin?",
+      "category": "missing_period",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "walmart-25",
+      "report_key": "walmart",
+      "question": "What was Walmart operating margin in 2023?",
+      "category": "missing_statement_page",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        56
+      ]
+    }
+  ]
+}

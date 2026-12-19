@@ -1,0 +1,37 @@
+{
+  "health": {
+    "status": "ready",
+    "version": "0.1.0",
+    "llm_enabled": false,
+    "dense_enabled": false,
+    "reranker_enabled": false
+  },
+  "corpus_fingerprint": "f36ae08eeb4b58489f8a12ac12231286ed1e709f2227d07b204df72ab5af0c19",
+  "question": "What was Microsoft's operating margin in 2023, how did it change from 2022, and what financial statement figures support that calculation?",
+  "negative_development_cases": {
+    "missing_year": {
+      "question": "What was Microsoft operating margin in 2030?",
+      "status": "insufficient_evidence",
+      "message": "No supported consolidated operating income for 2030 was retrieved."
+    },
+    "wrong_company": {
+      "question": "What was Apple's operating margin in 2023?",
+      "status": "needs_clarification",
+      "message": "The company in the question does not match the selected report."
+    },
+    "unsupported_segment": {
+      "question": "What was Microsoft Azure operating margin in 2023?",
+      "status": "unsupported_question",
+      "message": "This local planner supports annual consolidated figures, not segments, adjusted figures, quarters or forecasts."
+    },
+    "missing_period": {
+      "question": "What was Microsoft operating margin?",
+      "status": "needs_clarification",
+      "message": "Specify one fiscal year, or two fiscal years to compare."
+    }
+  },
+  "pdf_hash_verified": "3c318819680126f6817c2fbb3b8ffa7c01eae31dcfea7e174406e4fa70a5cf29",
+  "p50_ms": 5.347791506210342,
+  "p95_ms": 5.873552293633111,
+  "latency_scope": "50 sequential localhost HTTP requests, same development question, warm BM25 + deterministic planner; excludes startup, ingestion and model/API calls"
+}

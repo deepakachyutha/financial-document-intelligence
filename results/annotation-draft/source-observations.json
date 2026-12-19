@@ -1,0 +1,187 @@
+{
+  "pepsico": {
+    "page": 72,
+    "printed_page": "61",
+    "labels": [
+      "Net Revenue",
+      "Operating Profit",
+      "Net income"
+    ],
+    "values": [
+      [
+        91471,
+        86392,
+        79474
+      ],
+      [
+        11986,
+        11512,
+        11162
+      ],
+      [
+        9155,
+        8978,
+        7679
+      ]
+    ],
+    "decision": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo.",
+    "years": [
+      2023,
+      2022,
+      2021
+    ],
+    "currency": "USD",
+    "scale": 1000000,
+    "source_sha256": "0de484e5a954f6f46069571cee18c280b0ada1728b97e303251cb8e63a016afd",
+    "source_url": "https://www.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/2023-pepsico-annual-report.pdf",
+    "annotation_method": "Assistant visual transcription; not independently reviewed"
+  },
+  "costco": {
+    "page": 41,
+    "printed_page": "35",
+    "labels": [
+      "Total revenue",
+      "Operating income",
+      "Net income including noncontrolling interests"
+    ],
+    "values": [
+      [
+        242290,
+        226954,
+        195929
+      ],
+      [
+        8114,
+        7793,
+        6708
+      ],
+      [
+        6292,
+        5915,
+        5079
+      ]
+    ],
+    "decision": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization.",
+    "years": [
+      2023,
+      2022,
+      2021
+    ],
+    "currency": "USD",
+    "scale": 1000000,
+    "source_sha256": "002b2252df477b86c59ad5a9f5066048c96acd742b15eae6feecebf84315e5b2",
+    "source_url": "https://www.annualreports.com/HostedData/AnnualReportArchive/c/NASDAQ_COST_2023.pdf",
+    "annotation_method": "Assistant visual transcription; not independently reviewed"
+  },
+  "home_depot": {
+    "page": 46,
+    "printed_page": "39",
+    "labels": [
+      "Net sales",
+      "Operating income",
+      "Net earnings"
+    ],
+    "values": [
+      [
+        152669,
+        157403,
+        151157
+      ],
+      [
+        21689,
+        24039,
+        23040
+      ],
+      [
+        15143,
+        17105,
+        16433
+      ]
+    ],
+    "decision": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report.",
+    "years": [
+      2023,
+      2022,
+      2021
+    ],
+    "currency": "USD",
+    "scale": 1000000,
+    "source_sha256": "4c0b625e55680b34172bf730c4d3d3d902f57ee60892d8e0e1a914720225e59c",
+    "source_url": "https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_HD_2023.pdf",
+    "annotation_method": "Assistant visual transcription; not independently reviewed"
+  },
+  "intel": {
+    "page": 76,
+    "printed_page": "74",
+    "labels": [
+      "Net revenue",
+      "Operating income",
+      "Net income"
+    ],
+    "values": [
+      [
+        54228,
+        63054,
+        79024
+      ],
+      [
+        93,
+        2334,
+        19456
+      ],
+      [
+        1675,
+        8017,
+        19868
+      ]
+    ],
+    "decision": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero.",
+    "years": [
+      2023,
+      2022,
+      2021
+    ],
+    "currency": "USD",
+    "scale": 1000000,
+    "source_sha256": "94df1a703b709c14529891573e4efda26be8f7754bb18d40f50589bfb521f45c",
+    "source_url": "https://www.annualreports.com/HostedData/AnnualReportArchive/i/NASDAQ_INTC_2023.pdf",
+    "annotation_method": "Assistant visual transcription; not independently reviewed"
+  },
+  "adobe": {
+    "page": 53,
+    "printed_page": "53",
+    "labels": [
+      "Total revenue",
+      "Operating income",
+      "Net income"
+    ],
+    "values": [
+      [
+        19409,
+        17606,
+        15785
+      ],
+      [
+        6650,
+        6098,
+        5802
+      ],
+      [
+        5428,
+        4756,
+        4822
+      ]
+    ],
+    "decision": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation.",
+    "years": [
+      2023,
+      2022,
+      2021
+    ],
+    "currency": "USD",
+    "scale": 1000000,
+    "source_sha256": "5fc2363f122076a93a300342d68863ef2670c0032a415bc2edbc9f1d5324901a",
+    "source_url": "https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_ADBE_2023.pdf",
+    "annotation_method": "Assistant visual transcription; not independently reviewed"
+  }
+}

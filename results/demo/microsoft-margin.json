@@ -1,0 +1,415 @@
+{
+  "status": "answered",
+  "question": "What was Microsoft's operating margin in 2023, how did it change from 2022, and what financial statement figures support that calculation?",
+  "message": "FY2023 operating margin: 41.77 percent; FY2022 operating margin: 42.06 percent; Margin change FY2022 to FY2023: -0.28 percentage points",
+  "calculations": [
+    {
+      "step_id": "value_2023",
+      "label": "FY2023 operating margin",
+      "operation": "ratio_percent",
+      "formula": "(88523000000 / 211915000000) \u00d7 100",
+      "display_value": "41.77",
+      "result": {
+        "value": "41.77288063610409834131609371682042328292",
+        "unit": "percent",
+        "currency": null,
+        "fact_ids": [
+          "8f36235fe75de0632714fa6d:c1",
+          "2e85c0c23b36558d9be6d5d8:c1"
+        ]
+      }
+    },
+    {
+      "step_id": "value_2022",
+      "label": "FY2022 operating margin",
+      "operation": "ratio_percent",
+      "formula": "(83383000000 / 198270000000) \u00d7 100",
+      "display_value": "42.06",
+      "result": {
+        "value": "42.05527815604983103848287688505573208251",
+        "unit": "percent",
+        "currency": null,
+        "fact_ids": [
+          "8f36235fe75de0632714fa6d:c2",
+          "2e85c0c23b36558d9be6d5d8:c2"
+        ]
+      }
+    },
+    {
+      "step_id": "change",
+      "label": "Margin change FY2022 to FY2023",
+      "operation": "percentage_point_change",
+      "formula": "41.77288063610409834131609371682042328292 - 42.05527815604983103848287688505573208251",
+      "display_value": "-0.28",
+      "result": {
+        "value": "-0.28239751994573269716678316823530879959",
+        "unit": "percentage_points",
+        "currency": null,
+        "fact_ids": [
+          "8f36235fe75de0632714fa6d:c1",
+          "2e85c0c23b36558d9be6d5d8:c1",
+          "8f36235fe75de0632714fa6d:c2",
+          "2e85c0c23b36558d9be6d5d8:c2"
+        ]
+      }
+    }
+  ],
+  "output_steps": [
+    "value_2023",
+    "value_2022",
+    "change"
+  ],
+  "citations": [
+    {
+      "fact": {
+        "fact_id": "2e85c0c23b36558d9be6d5d8:c1",
+        "evidence_id": "2e85c0c23b36558d9be6d5d8",
+        "metric": "Total revenue",
+        "raw": "211,915",
+        "value": "211915",
+        "year": 2023,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 1
+      },
+      "evidence": {
+        "evidence_id": "2e85c0c23b36558d9be6d5d8",
+        "document_id": "ca2e17a97c6d5ec84c64989e",
+        "kind": "table_row",
+        "text": "Total revenue: 2023 = 211,915; 2022 = 198,270; 2021 = 168,088",
+        "location": {
+          "pdf_page": 44,
+          "printed_page": "43",
+          "bbox": [
+            66.02400207519531,
+            157.48757934570312,
+            573.8865966796875,
+            168.96678161621094
+          ],
+          "table_id": "p44-aligned",
+          "row_index": 2,
+          "dataset_locator": null
+        },
+        "heading": "INCOME STATEMENTS. USD; scale 1000000.",
+        "cells": [
+          "Total revenue",
+          "211,915",
+          "198,270",
+          "168,088"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "native_pdf",
+          "engine": "pymupdf-1.28.2",
+          "language": null,
+          "model_sha256": null,
+          "dpi": null,
+          "verification_dpi": null,
+          "validation": "not_applicable"
+        }
+      },
+      "source": {
+        "document_id": "ca2e17a97c6d5ec84c64989e",
+        "title": "microsoft-2023",
+        "company": "Microsoft",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "3c318819680126f6817c2fbb3b8ffa7c01eae31dcfea7e174406e4fa70a5cf29",
+        "source_url": "https://www.annualreports.com/HostedData/AnnualReportArchive/m/NASDAQ_MSFT_2023.pdf",
+        "source_type": "pdf",
+        "page_count": 85,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    },
+    {
+      "fact": {
+        "fact_id": "2e85c0c23b36558d9be6d5d8:c2",
+        "evidence_id": "2e85c0c23b36558d9be6d5d8",
+        "metric": "Total revenue",
+        "raw": "198,270",
+        "value": "198270",
+        "year": 2022,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 2
+      },
+      "evidence": {
+        "evidence_id": "2e85c0c23b36558d9be6d5d8",
+        "document_id": "ca2e17a97c6d5ec84c64989e",
+        "kind": "table_row",
+        "text": "Total revenue: 2023 = 211,915; 2022 = 198,270; 2021 = 168,088",
+        "location": {
+          "pdf_page": 44,
+          "printed_page": "43",
+          "bbox": [
+            66.02400207519531,
+            157.48757934570312,
+            573.8865966796875,
+            168.96678161621094
+          ],
+          "table_id": "p44-aligned",
+          "row_index": 2,
+          "dataset_locator": null
+        },
+        "heading": "INCOME STATEMENTS. USD; scale 1000000.",
+        "cells": [
+          "Total revenue",
+          "211,915",
+          "198,270",
+          "168,088"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "native_pdf",
+          "engine": "pymupdf-1.28.2",
+          "language": null,
+          "model_sha256": null,
+          "dpi": null,
+          "verification_dpi": null,
+          "validation": "not_applicable"
+        }
+      },
+      "source": {
+        "document_id": "ca2e17a97c6d5ec84c64989e",
+        "title": "microsoft-2023",
+        "company": "Microsoft",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "3c318819680126f6817c2fbb3b8ffa7c01eae31dcfea7e174406e4fa70a5cf29",
+        "source_url": "https://www.annualreports.com/HostedData/AnnualReportArchive/m/NASDAQ_MSFT_2023.pdf",
+        "source_type": "pdf",
+        "page_count": 85,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    },
+    {
+      "fact": {
+        "fact_id": "8f36235fe75de0632714fa6d:c1",
+        "evidence_id": "8f36235fe75de0632714fa6d",
+        "metric": "Operating income",
+        "raw": "88,523",
+        "value": "88523",
+        "year": 2023,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 1
+      },
+      "evidence": {
+        "evidence_id": "8f36235fe75de0632714fa6d",
+        "document_id": "ca2e17a97c6d5ec84c64989e",
+        "kind": "table_row",
+        "text": "Operating income: 2023 = 88,523; 2022 = 83,383; 2021 = 69,916",
+        "location": {
+          "pdf_page": 44,
+          "printed_page": "43",
+          "bbox": [
+            36.02399826049805,
+            281.10760498046875,
+            574.1227416992188,
+            292.6167907714844
+          ],
+          "table_id": "p44-aligned",
+          "row_index": 10,
+          "dataset_locator": null
+        },
+        "heading": "INCOME STATEMENTS. USD; scale 1000000.",
+        "cells": [
+          "Operating income",
+          "88,523",
+          "83,383",
+          "69,916"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "native_pdf",
+          "engine": "pymupdf-1.28.2",
+          "language": null,
+          "model_sha256": null,
+          "dpi": null,
+          "verification_dpi": null,
+          "validation": "not_applicable"
+        }
+      },
+      "source": {
+        "document_id": "ca2e17a97c6d5ec84c64989e",
+        "title": "microsoft-2023",
+        "company": "Microsoft",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "3c318819680126f6817c2fbb3b8ffa7c01eae31dcfea7e174406e4fa70a5cf29",
+        "source_url": "https://www.annualreports.com/HostedData/AnnualReportArchive/m/NASDAQ_MSFT_2023.pdf",
+        "source_type": "pdf",
+        "page_count": 85,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    },
+    {
+      "fact": {
+        "fact_id": "8f36235fe75de0632714fa6d:c2",
+        "evidence_id": "8f36235fe75de0632714fa6d",
+        "metric": "Operating income",
+        "raw": "83,383",
+        "value": "83383",
+        "year": 2022,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 2
+      },
+      "evidence": {
+        "evidence_id": "8f36235fe75de0632714fa6d",
+        "document_id": "ca2e17a97c6d5ec84c64989e",
+        "kind": "table_row",
+        "text": "Operating income: 2023 = 88,523; 2022 = 83,383; 2021 = 69,916",
+        "location": {
+          "pdf_page": 44,
+          "printed_page": "43",
+          "bbox": [
+            36.02399826049805,
+            281.10760498046875,
+            574.1227416992188,
+            292.6167907714844
+          ],
+          "table_id": "p44-aligned",
+          "row_index": 10,
+          "dataset_locator": null
+        },
+        "heading": "INCOME STATEMENTS. USD; scale 1000000.",
+        "cells": [
+          "Operating income",
+          "88,523",
+          "83,383",
+          "69,916"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "native_pdf",
+          "engine": "pymupdf-1.28.2",
+          "language": null,
+          "model_sha256": null,
+          "dpi": null,
+          "verification_dpi": null,
+          "validation": "not_applicable"
+        }
+      },
+      "source": {
+        "document_id": "ca2e17a97c6d5ec84c64989e",
+        "title": "microsoft-2023",
+        "company": "Microsoft",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "3c318819680126f6817c2fbb3b8ffa7c01eae31dcfea7e174406e4fa70a5cf29",
+        "source_url": "https://www.annualreports.com/HostedData/AnnualReportArchive/m/NASDAQ_MSFT_2023.pdf",
+        "source_type": "pdf",
+        "page_count": 85,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    }
+  ],
+  "retrieved": [
+    {
+      "evidence_id": "2e85c0c23b36558d9be6d5d8",
+      "score": 0.01639344262295082,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "8f36235fe75de0632714fa6d",
+      "score": 0.01639344262295082,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "855063804b28ff25785c4128",
+      "score": 0.016129032258064516,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "cb55617a3cc7ce448a4fe36d",
+      "score": 0.016129032258064516,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "4ad9254338a70b81d640255d",
+      "score": 0.015873015873015872,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "85e8594fd8358fef1542630a",
+      "score": 0.015873015873015872,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "1a449e9a6e2f1746290447e9",
+      "score": 0.015625,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "faee7e26f083fb37da829973",
+      "score": 0.015625,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "66d9e78d04a0ae76a08fb958",
+      "score": 0.015384615384615385,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "6ec251928b9f2ad88d93d130",
+      "score": 0.015384615384615385,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "2d1373b50fa7f455ac33bb00",
+      "score": 0.015151515151515152,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "30b0efe1b97da5ba5c1b8943",
+      "score": 0.015151515151515152,
+      "method": "bm25:query_fusion"
+    }
+  ],
+  "corpus_fingerprint": "da5e9feb397ac2b02e2e17dacf45fb3c2f9c5ae8ababf803ccc307cb3e690c1f",
+  "planner": "deterministic-v1",
+  "timings_ms": {
+    "retrieval": 19.43437500017353,
+    "planning": 1.079500000059852,
+    "validation_and_calculation": 1.5667499999381107,
+    "total": 23.611583000047176
+  },
+  "usage": {},
+  "limitations": [
+    "Rounded display: 2 decimals; calculations retain Decimal precision.",
+    "The selected report defines the company and accounting version."
+  ]
+}

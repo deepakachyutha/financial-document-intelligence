@@ -1,0 +1,59 @@
+{
+  "case_manifest_sha256": "2596c2967f091efdc5b9a734295ae479d3f5a4ad341b7d85ee350352d511f806",
+  "runtime_sha256": "cfe32eae113aa34d1fa3c056826d47e7f665c17c88cbf66582f484d7d3ff0a50",
+  "case_count": 100,
+  "report_count": 4,
+  "case_categories": {
+    "direct_figure": 36,
+    "margin": 24,
+    "revenue_growth": 8,
+    "margin_change": 12,
+    "incorrect_premise": 4,
+    "missing_year": 4,
+    "wrong_company": 4,
+    "missing_period": 4,
+    "missing_statement_page": 4
+  },
+  "definition": "Development retest of the same 100 previously held-out PDF cases after parser heading/currency-alignment repairs, financial alias expansion, and encoding warnings. These results are post-hoc and are not fresh held-out generalization evidence. Original frozen results are retained separately.",
+  "model_revisions": {
+    "embedding": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "reranker": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+  },
+  "planner": "deterministic-v1",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.11.5",
+  "corpora": {
+    "apple": {
+      "fingerprint": "c6d36129972a7a089d71a988f5312b33e137577e607bd5511680a476f22bdf20",
+      "evidence": 1599,
+      "facts": 628,
+      "warnings": []
+    },
+    "nvidia": {
+      "fingerprint": "3ac53c9e1060656fc156ce5eb65988309011999977653ca63f29dff41b18503e",
+      "evidence": 4270,
+      "facts": 621,
+      "warnings": [
+        "Page 2 has little or no embedded text; OCR not applied",
+        "Page 4 has little or no embedded text; OCR not applied",
+        "Page 9 has little or no embedded text; OCR not applied",
+        "Page 10 has little or no embedded text; OCR not applied",
+        "Page 13 has little or no embedded text; OCR not applied"
+      ]
+    },
+    "coca_cola": {
+      "fingerprint": "81cc8bfa5e09451e8c4910fefed208f5c83fdbe08ec0bd6cdc51a8823f4eec38",
+      "evidence": 2492,
+      "facts": 892,
+      "warnings": []
+    },
+    "walmart": {
+      "fingerprint": "d2f9600149bf91a04d2f99096a1372632a9322f14c7bf0b7e29b0292a0fbfcef",
+      "evidence": 1456,
+      "facts": 0,
+      "warnings": [
+        "Page 1 has little or no embedded text; OCR not applied"
+      ]
+    }
+  }
+}

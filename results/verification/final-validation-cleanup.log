@@ -1,0 +1,14 @@
+finintel-final-check
+finintel-final-test-results
+finintel-final-additions
+finintel-final-additions-verified
+Untagged: finintel-final-check-runtime:latest
+Deleted: sha256:bc9c276c80e666cae30d0560bd4bb0841e8d5446b9fc9741ece43cf3848022a0
+ Container finintel-final-validation-db-1 Stopping 
+ Container finintel-final-validation-db-1 Stopped 
+ Container finintel-final-validation-db-1 Removing 
+ Container finintel-final-validation-db-1 Removed 
+ Network finintel-final-validation_default Removing 
+ Volume finintel-final-validation_postgres_data Removing 
+ Volume finintel-final-validation_postgres_data Removed 
+ Network finintel-final-validation_default Removed 

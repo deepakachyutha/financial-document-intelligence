@@ -1,0 +1,92 @@
+{
+  "hybrid_minus_dense": {
+    "recall_at_5": {
+      "mean_delta": 0.005833333333333334,
+      "paired_ci95_by_report": [
+        -0.04494869694132334,
+        0.05434782608695652
+      ]
+    },
+    "complete_support_at_5": {
+      "mean_delta": -0.01,
+      "paired_ci95_by_report": [
+        -0.0721837414089347,
+        0.050505050505050504
+      ]
+    },
+    "mrr_at_5": {
+      "mean_delta": -0.016666666666666666,
+      "paired_ci95_by_report": [
+        -0.05866332442067736,
+        0.02829879679144384
+      ]
+    },
+    "ndcg_at_5": {
+      "mean_delta": -0.008857609125218815,
+      "paired_ci95_by_report": [
+        -0.04616553102338185,
+        0.029882433652972894
+      ]
+    }
+  },
+  "hybrid_rerank_minus_hybrid": {
+    "recall_at_5": {
+      "mean_delta": 0.07583333333333332,
+      "paired_ci95_by_report": [
+        0.02685549225708096,
+        0.13107140397989395
+      ]
+    },
+    "complete_support_at_5": {
+      "mean_delta": 0.07,
+      "paired_ci95_by_report": [
+        0.008552631578947381,
+        0.1351421734234234
+      ]
+    },
+    "mrr_at_5": {
+      "mean_delta": 0.1285,
+      "paired_ci95_by_report": [
+        0.06364494047619049,
+        0.19476782728141423
+      ]
+    },
+    "ndcg_at_5": {
+      "mean_delta": 0.1029850487031251,
+      "paired_ci95_by_report": [
+        0.05466533829566986,
+        0.15445153258952546
+      ]
+    }
+  },
+  "hybrid_rerank_minus_bm25": {
+    "recall_at_5": {
+      "mean_delta": 0.14833333333333332,
+      "paired_ci95_by_report": [
+        0.09027598797250859,
+        0.21821825827455235
+      ]
+    },
+    "complete_support_at_5": {
+      "mean_delta": 0.13,
+      "paired_ci95_by_report": [
+        0.056074766355140186,
+        0.21052631578947367
+      ]
+    },
+    "mrr_at_5": {
+      "mean_delta": 0.1806666666666667,
+      "paired_ci95_by_report": [
+        0.11854710144927534,
+        0.2473065330726621
+      ]
+    },
+    "ndcg_at_5": {
+      "mean_delta": 0.1676431146918484,
+      "paired_ci95_by_report": [
+        0.11611355750779209,
+        0.2322557542495361
+      ]
+    }
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+  "arithmetic": {
+    "seed": 20261016,
+    "checks": 600,
+    "passed": 600,
+    "oracle": "Fraction"
+  },
+  "prepared_comparisons": {
+    "rag-pilot-8-prepared": {
+      "cases": 8,
+      "integrity_verified": true
+    },
+    "rag-100-prepared": {
+      "cases": 100,
+      "integrity_verified": true
+    }
+  },
+  "replays": [
+    {
+      "manifest": "configs/pdf-qa-100-ocr-retest.json",
+      "cases": 100,
+      "passed": 100,
+      "scope": "Historical development replay; stored extraction, freshly executed answering",
+      "rows": [
+        {
+          "case_id": "apple-01",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-02",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-03",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-04",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-05",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-06",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-07",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-08",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-09",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-10",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-11",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-12",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-13",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-14",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-15",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-16",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-17",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-18",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-19",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-20",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-21",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "apple-22",
+          "status": "insufficient_evidence",
+          "passed": true
+        },
+        {
+          "case_id": "apple-23",
+          "status": "needs_clarification",
+          "passed": true
+        },
+        {
+          "case_id": "apple-24",
+          "status": "needs_clarification",
+          "passed": true
+        },
+        {
+          "case_id": "apple-25",
+          "status": "insufficient_evidence",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-01",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-02",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-03",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-04",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-05",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-06",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-07",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-08",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-09",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-10",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-11",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-12",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-13",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-14",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-15",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-16",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-17",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-18",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-19",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-20",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-21",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-22",
+          "status": "insufficient_evidence",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-23",
+          "status": "needs_clarification",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-24",
+          "status": "needs_clarification",
+          "passed": true
+        },
+        {
+          "case_id": "nvidia-25",
+          "status": "insufficient_evidence",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-01",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-02",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-03",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-04",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-05",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-06",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-07",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-08",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-09",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-10",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-11",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-12",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-13",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-14",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-15",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-16",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-17",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-18",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-19",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-20",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-21",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-22",
+          "status": "insufficient_evidence",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-23",
+          "status": "needs_clarification",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-24",
+          "status": "needs_clarification",
+          "passed": true
+        },
+        {
+          "case_id": "coca_cola-25",
+          "status": "insufficient_evidence",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-01",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-02",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-03",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-04",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-05",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-06",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-07",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-08",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-09",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-10",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-11",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-12",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-13",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-14",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-15",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-16",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-17",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-18",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-19",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-20",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-21",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-22",
+          "status": "insufficient_evidence",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-23",
+          "status": "needs_clarification",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-24",
+          "status": "needs_clarification",
+          "passed": true
+        },
+        {
+          "case_id": "walmart-25",
+          "status": "insufficient_evidence",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "manifest": "configs/target-ocr-12-retest.json",
+      "cases": 12,
+      "passed": 12,
+      "scope": "Historical development replay; stored extraction, freshly executed answering",
+      "rows": [
+        {
+          "case_id": "target-01",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "target-02",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "target-03",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "target-04",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "target-05",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "target-06",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "target-07",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "target-08",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "target-09",
+          "status": "answered",
+          "passed": true
+        },
+        {
+          "case_id": "target-10",
+          "status": "insufficient_evidence",
+          "passed": true
+        },
+        {
+          "case_id": "target-11",
+          "status": "needs_clarification",
+          "passed": true
+        },
+        {
+          "case_id": "target-12",
+          "status": "insufficient_evidence",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "live_api_calls": 0,
+  "fresh_report_inference_calls": 0
+}

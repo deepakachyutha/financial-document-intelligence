@@ -1,0 +1,12 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "xhigh",
+  "prepared_directory": "results/rag-pilot-8-prepared",
+  "output_directory": "results/rag-pilot-luna-live",
+  "max_requests": 16,
+  "max_output_tokens": 5000,
+  "status": "not_run_missing_api_key",
+  "selected_by": "user",
+  "date": "2026-10-16",
+  "note": "Documented run selection; the CLI reads environment/arguments, not this file. No credentials stored."
+}

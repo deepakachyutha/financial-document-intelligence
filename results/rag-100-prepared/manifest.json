@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_count": 100,
+  "arms": [
+    "direct_rag",
+    "program"
+  ],
+  "required_requests": 200,
+  "paid_requests_made": 0,
+  "method": "bm25",
+  "model_revisions": {
+    "embedding": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "reranker": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+  },
+  "inference_runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+  "experiment_sha256": "c29329d3f9bb275b1b7b93edbe4addcfb5580796e7e557fb04c5707626658cd2",
+  "case_manifest_sha256": "fd9a102beb00fcedf846d94f41c04f63bea4c96a946329e682e3d411f6f4eabe",
+  "contexts_sha256": "a89f994d904848319c42e3b405b3f8123f2d48961e27a592280ebd9186239f79",
+  "labels_sha256": "fd9a102beb00fcedf846d94f41c04f63bea4c96a946329e682e3d411f6f4eabe",
+  "corpora": {
+    "apple": "21e6e1922699d1a2d7178050ed3b5fc31a24e2f4437b0638211bfb816338e1ab",
+    "nvidia": "f63582165b8496987265fd492d6bb178fcb4f7aff9625400066040a6fe41e859",
+    "coca_cola": "3398d3efcee13c00e4566f38ec60a9cad44e2699ab002d374c19d7e3fdfa0872",
+    "walmart": "e2475e6b3c3bfb512a149be186a7d39cf844f8485ac5206dcf8b9cea6cca94eb"
+  },
+  "definition": "Paired development comparison; identical evidence/facts, model, effort and output-token cap. Direct RAG computes answers; program arm uses validated Decimal arithmetic. JSON formatting enables scoring in both arms.",
+  "source_evaluation_definition": "Post-hoc development retest of the same 100 PDF cases after adding selective OCR and two-resolution agreement for numeric operands. Not fresh held-out generalization evidence; previous runs retained. Quality detection checks raw embedded text before reading-order sorting strips invalid characters. Initial OCR gate failure retained in results/pdf-qa-100-ocr-initial. Final run also supports standalone parenthesized scale headers such as (millions, except per share data), discovered on Target. Final UI verification also replaces PDF navigation labels with observed footer numbers for printed-page citations.",
+  "python": "3.11.5",
+  "revision_note": "Pre-release request-budget hardening: reject foreign resume records and enforce a per-call attempt counter. Prior prepared inputs and code retained in initial directories. Contexts unchanged; no live requests."
+}

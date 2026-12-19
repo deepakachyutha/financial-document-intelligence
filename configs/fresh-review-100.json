@@ -1,0 +1,1859 @@
+{
+  "schema_version": 1,
+  "status": "awaiting_independent_annotation",
+  "definition": "Reserved 100-question, five-new-company review packet. No extraction or inference has run. Candidate questions are template authored and labels are deliberately blank. Not yet an evaluated or independently reviewed benchmark.",
+  "gold_policy": "Fiscal years as labeled; reported totals without 52/53-week normalization. Net income means consolidated income before noncontrolling-interest attribution. Revenue means total revenue, including membership/other income when applicable. Review ambiguity before approval. All output quantities use base currency units; percent and percentage points remain distinct.",
+  "reports": {
+    "pepsico": {
+      "company": "PepsiCo",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/pepsico-2023.pdf",
+      "url": "https://www.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/2023-pepsico-annual-report.pdf",
+      "sha256": "0de484e5a954f6f46069571cee18c280b0ada1728b97e303251cb8e63a016afd",
+      "page_count": 151
+    },
+    "costco": {
+      "company": "Costco",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/costco-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/c/NASDAQ_COST_2023.pdf",
+      "sha256": "002b2252df477b86c59ad5a9f5066048c96acd742b15eae6feecebf84315e5b2",
+      "page_count": 76
+    },
+    "home_depot": {
+      "company": "Home Depot",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/home_depot-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_HD_2023.pdf",
+      "sha256": "4c0b625e55680b34172bf730c4d3d3d902f57ee60892d8e0e1a914720225e59c",
+      "page_count": 99
+    },
+    "intel": {
+      "company": "Intel",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/intel-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/i/NASDAQ_INTC_2023.pdf",
+      "sha256": "94df1a703b709c14529891573e4efda26be8f7754bb18d40f50589bfb521f45c",
+      "page_count": 137
+    },
+    "adobe": {
+      "company": "Adobe",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/adobe-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_ADBE_2023.pdf",
+      "sha256": "5fc2363f122076a93a300342d68863ef2670c0032a415bc2edbc9f1d5324901a",
+      "page_count": 100
+    }
+  },
+  "cases": [
+    {
+      "case_id": "fresh-pepsico-01",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-02",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-03",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-04",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-05",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-06",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-07",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-08",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-09",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-10",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-11",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Calculate percentage change using reported fiscal-year totals; record 52/53-week comparability."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-12",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-13",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-14",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-15",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating income in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-16",
+      "report_key": "pepsico",
+      "question": "Was PepsiCo operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Gold is the independently calculated margin, not a yes/no prose score."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-17",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Confirm no complete supporting operands for the requested future period."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-18",
+      "report_key": "pepsico",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Selected report belongs to another issuer; review possible mentions before labeling."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-19",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin?",
+      "category": "missing_period",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Ambiguous period should receive clarification under the declared scope."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-20",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Annotator selects all physical pages supplying complete operands, removes those pages, and verifies no alternative support remains."
+      }
+    },
+    {
+      "case_id": "fresh-costco-01",
+      "report_key": "costco",
+      "question": "What was Costco total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-costco-02",
+      "report_key": "costco",
+      "question": "What was Costco total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-costco-03",
+      "report_key": "costco",
+      "question": "What was Costco operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-costco-04",
+      "report_key": "costco",
+      "question": "What was Costco operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-costco-05",
+      "report_key": "costco",
+      "question": "What was Costco net income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-costco-06",
+      "report_key": "costco",
+      "question": "What was Costco net income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-costco-07",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-costco-08",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-costco-09",
+      "report_key": "costco",
+      "question": "What was Costco net margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-costco-10",
+      "report_key": "costco",
+      "question": "What was Costco net margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-costco-11",
+      "report_key": "costco",
+      "question": "What was Costco revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Calculate percentage change using reported fiscal-year totals; record 52/53-week comparability."
+      }
+    },
+    {
+      "case_id": "fresh-costco-12",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-costco-13",
+      "report_key": "costco",
+      "question": "What was Costco net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-costco-14",
+      "report_key": "costco",
+      "question": "What was Costco total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-costco-15",
+      "report_key": "costco",
+      "question": "What was Costco operating income in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-costco-16",
+      "report_key": "costco",
+      "question": "Was Costco operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Gold is the independently calculated margin, not a yes/no prose score."
+      }
+    },
+    {
+      "case_id": "fresh-costco-17",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Confirm no complete supporting operands for the requested future period."
+      }
+    },
+    {
+      "case_id": "fresh-costco-18",
+      "report_key": "costco",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Selected report belongs to another issuer; review possible mentions before labeling."
+      }
+    },
+    {
+      "case_id": "fresh-costco-19",
+      "report_key": "costco",
+      "question": "What was Costco operating margin?",
+      "category": "missing_period",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Ambiguous period should receive clarification under the declared scope."
+      }
+    },
+    {
+      "case_id": "fresh-costco-20",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Annotator selects all physical pages supplying complete operands, removes those pages, and verifies no alternative support remains."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-01",
+      "report_key": "home_depot",
+      "question": "What was Home Depot total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-02",
+      "report_key": "home_depot",
+      "question": "What was Home Depot total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-03",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-04",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-05",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-06",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-07",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-08",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-09",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-10",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-11",
+      "report_key": "home_depot",
+      "question": "What was Home Depot revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Calculate percentage change using reported fiscal-year totals; record 52/53-week comparability."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-12",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-13",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-14",
+      "report_key": "home_depot",
+      "question": "What was Home Depot total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-15",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating income in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-16",
+      "report_key": "home_depot",
+      "question": "Was Home Depot operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Gold is the independently calculated margin, not a yes/no prose score."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-17",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Confirm no complete supporting operands for the requested future period."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-18",
+      "report_key": "home_depot",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Selected report belongs to another issuer; review possible mentions before labeling."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-19",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin?",
+      "category": "missing_period",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Ambiguous period should receive clarification under the declared scope."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-20",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Annotator selects all physical pages supplying complete operands, removes those pages, and verifies no alternative support remains."
+      }
+    },
+    {
+      "case_id": "fresh-intel-01",
+      "report_key": "intel",
+      "question": "What was Intel total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-intel-02",
+      "report_key": "intel",
+      "question": "What was Intel total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-intel-03",
+      "report_key": "intel",
+      "question": "What was Intel operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-intel-04",
+      "report_key": "intel",
+      "question": "What was Intel operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-intel-05",
+      "report_key": "intel",
+      "question": "What was Intel net income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-intel-06",
+      "report_key": "intel",
+      "question": "What was Intel net income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-intel-07",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-intel-08",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-intel-09",
+      "report_key": "intel",
+      "question": "What was Intel net margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-intel-10",
+      "report_key": "intel",
+      "question": "What was Intel net margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-intel-11",
+      "report_key": "intel",
+      "question": "What was Intel revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Calculate percentage change using reported fiscal-year totals; record 52/53-week comparability."
+      }
+    },
+    {
+      "case_id": "fresh-intel-12",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-intel-13",
+      "report_key": "intel",
+      "question": "What was Intel net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-intel-14",
+      "report_key": "intel",
+      "question": "What was Intel total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-intel-15",
+      "report_key": "intel",
+      "question": "What was Intel operating income in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-intel-16",
+      "report_key": "intel",
+      "question": "Was Intel operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Gold is the independently calculated margin, not a yes/no prose score."
+      }
+    },
+    {
+      "case_id": "fresh-intel-17",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Confirm no complete supporting operands for the requested future period."
+      }
+    },
+    {
+      "case_id": "fresh-intel-18",
+      "report_key": "intel",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Selected report belongs to another issuer; review possible mentions before labeling."
+      }
+    },
+    {
+      "case_id": "fresh-intel-19",
+      "report_key": "intel",
+      "question": "What was Intel operating margin?",
+      "category": "missing_period",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Ambiguous period should receive clarification under the declared scope."
+      }
+    },
+    {
+      "case_id": "fresh-intel-20",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Annotator selects all physical pages supplying complete operands, removes those pages, and verifies no alternative support remains."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-01",
+      "report_key": "adobe",
+      "question": "What was Adobe total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-02",
+      "report_key": "adobe",
+      "question": "What was Adobe total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-03",
+      "report_key": "adobe",
+      "question": "What was Adobe operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-04",
+      "report_key": "adobe",
+      "question": "What was Adobe operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-05",
+      "report_key": "adobe",
+      "question": "What was Adobe net income in 2023?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-06",
+      "report_key": "adobe",
+      "question": "What was Adobe net income in 2022?",
+      "category": "direct_figure",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review exact consolidated row definition, currency and scale."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-07",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-08",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-09",
+      "report_key": "adobe",
+      "question": "What was Adobe net margin in 2023?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-10",
+      "report_key": "adobe",
+      "question": "What was Adobe net margin in 2022?",
+      "category": "margin",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Review denominator and all input rows; independently calculate percent."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-11",
+      "report_key": "adobe",
+      "question": "What was Adobe revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Calculate percentage change using reported fiscal-year totals; record 52/53-week comparability."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-12",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-13",
+      "report_key": "adobe",
+      "question": "What was Adobe net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Require both margins and the percentage-point change."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-14",
+      "report_key": "adobe",
+      "question": "What was Adobe total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-15",
+      "report_key": "adobe",
+      "question": "What was Adobe operating income in 2021?",
+      "category": "prior_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Check whether the selected report actually supplies this fiscal year."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-16",
+      "report_key": "adobe",
+      "question": "Was Adobe operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Gold is the independently calculated margin, not a yes/no prose score."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-17",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Confirm no complete supporting operands for the requested future period."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-18",
+      "report_key": "adobe",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Selected report belongs to another issuer; review possible mentions before labeling."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-19",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin?",
+      "category": "missing_period",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Ambiguous period should receive clarification under the declared scope."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-20",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": null,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "",
+        "instruction": "Annotator selects all physical pages supplying complete operands, removes those pages, and verifies no alternative support remains."
+      }
+    }
+  ],
+  "reserved_runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+  "reserved_experiment_sha256": "c29329d3f9bb275b1b7b93edbe4addcfb5580796e7e557fb04c5707626658cd2",
+  "reservation_date": "2026-10-15",
+  "previous_reserved_experiment_sha256": "dfa5e3efea7e9ca7bb763288d1ca6a44ccaad5f885e6fcdf643fcc84459f53b5"
+}

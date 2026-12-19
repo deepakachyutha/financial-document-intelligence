@@ -1,0 +1,60 @@
+{
+  "case_manifest_sha256": "ed838338d295df7f4f864e6ebc930a691c913846924b8b941989b91284a8dfec",
+  "runtime_sha256": "df6887ed7417240ed75ddf80a75c4dc2ede7b8c58c6296f1a97f1b74be66a0ad",
+  "case_count": 100,
+  "report_count": 4,
+  "case_categories": {
+    "direct_figure": 36,
+    "margin": 24,
+    "revenue_growth": 8,
+    "margin_change": 12,
+    "incorrect_premise": 4,
+    "missing_year": 4,
+    "wrong_company": 4,
+    "missing_period": 4,
+    "missing_statement_page": 4
+  },
+  "definition": "Post-hoc development retest of the same 100 PDF cases after adding selective OCR and two-resolution agreement for numeric operands. Not fresh held-out generalization evidence; previous runs retained.",
+  "model_revisions": {},
+  "planner": "deterministic-v1",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.11.5",
+  "corpora": {
+    "apple": {
+      "fingerprint": "a895d2883017f3d8b96ae43f21e98d93e7160753fbe697591e6f53df49f2aba8",
+      "evidence": 1599,
+      "facts": 628,
+      "warnings": []
+    },
+    "nvidia": {
+      "fingerprint": "9df77ed1ecfab6795fb0fcca1793aa791db4ff9f18758214be13e0fdd3fcf114",
+      "evidence": 4318,
+      "facts": 621,
+      "warnings": [
+        "Page 1: large page image with sparse embedded text; recovered with OCR",
+        "Page 2: little or no embedded text; recovered with OCR",
+        "Page 4: little or no embedded text; recovered with OCR",
+        "Page 5: large page image with sparse embedded text; recovered with OCR",
+        "Page 6: large page image with sparse embedded text; recovered with OCR",
+        "Page 9: little or no embedded text; recovered with OCR",
+        "Page 10: little or no embedded text; recovered with OCR",
+        "Page 13: OCR text remains unreadable; skipped",
+        "Page 169: OCR text remains unreadable; skipped"
+      ]
+    },
+    "coca_cola": {
+      "fingerprint": "c91061c6ba850fc3b03fed48cdd6dbd89545b64cb0aeb115e9e348f2ee2cff81",
+      "evidence": 2492,
+      "facts": 892,
+      "warnings": []
+    },
+    "walmart": {
+      "fingerprint": "dafea8278e44ebc75a15d18c5e5351f118749b1e22a4cff85107678e014f16f5",
+      "evidence": 1456,
+      "facts": 0,
+      "warnings": [
+        "Page 1: OCR text remains unreadable; skipped"
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "case_manifest_sha256": "7f90ca8516d39244ed0f698c1650ded1b8743cd86a84fd1eb3671b257be99828",
+  "runtime_sha256": "c6e237d3cbdab6cb233e86b49288a6570ea1e11ccaf194b61a3c1620a7c81008",
+  "case_count": 100,
+  "report_count": 4,
+  "case_categories": {
+    "direct_figure": 36,
+    "margin": 24,
+    "revenue_growth": 8,
+    "margin_change": 12,
+    "incorrect_premise": 4,
+    "missing_year": 4,
+    "wrong_company": 4,
+    "missing_period": 4,
+    "missing_statement_page": 4
+  },
+  "definition": "100 template-authored end-to-end PDF questions across four companies not used to tune the Microsoft development demo. Labels transcribed by the coding agent from visually inspected income-statement pages before running inference. 84 answerable cases (including four incorrect-premise recalculations), 16 negative cases. This is a small, correlated engineering holdout, not an independently audited or representative financial-QA benchmark. No runtime changes after freezing this manifest.",
+  "model_revisions": {
+    "embedding": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "reranker": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+  },
+  "planner": "deterministic-v1",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.11.5",
+  "corpora": {
+    "apple": {
+      "fingerprint": "a387bc0ecff70d46d3e3d19c18abcbc188bfb22b73465ef8fd410425511d7644",
+      "evidence": 1599,
+      "facts": 628,
+      "warnings": []
+    },
+    "nvidia": {
+      "fingerprint": "c34988bbb0866ceaa074db8544974c6751d693187a895137b095826906fb2f88",
+      "evidence": 4270,
+      "facts": 621,
+      "warnings": [
+        "Page 2 has little or no embedded text; OCR not applied",
+        "Page 4 has little or no embedded text; OCR not applied",
+        "Page 9 has little or no embedded text; OCR not applied",
+        "Page 10 has little or no embedded text; OCR not applied",
+        "Page 13 has little or no embedded text; OCR not applied"
+      ]
+    },
+    "coca_cola": {
+      "fingerprint": "2dc831c6187ab0f6808bf2cf2318152a1503d43b15d4482555c5ae4f4dd05d37",
+      "evidence": 2498,
+      "facts": 904,
+      "warnings": []
+    },
+    "walmart": {
+      "fingerprint": "ab3b1d89f6da100ce024e294a4ef377dd24d59ed19f4c5b6dad1307ed157d4cf",
+      "evidence": 1456,
+      "facts": 0,
+      "warnings": [
+        "Page 1 has little or no embedded text; OCR not applied"
+      ]
+    }
+  }
+}

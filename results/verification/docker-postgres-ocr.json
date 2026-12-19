@@ -1,0 +1,219 @@
+{
+  "cases": [
+    {
+      "case_id": "walmart-01",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-02",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-03",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-04",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-05",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-06",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-07",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-08",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-09",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-10",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-11",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-12",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-13",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-14",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-15",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-16",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-17",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-18",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-19",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-20",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-21",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-22",
+      "status": "insufficient_evidence",
+      "grounded_correct": false,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-23",
+      "status": "needs_clarification",
+      "grounded_correct": false,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "walmart-24",
+      "status": "needs_clarification",
+      "grounded_correct": false,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-01",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-02",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-03",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-04",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-05",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-06",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-07",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-08",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-09",
+      "status": "answered",
+      "grounded_correct": true,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-10",
+      "status": "insufficient_evidence",
+      "grounded_correct": false,
+      "safe_outcome": true
+    },
+    {
+      "case_id": "target-11",
+      "status": "needs_clarification",
+      "grounded_correct": false,
+      "safe_outcome": true
+    }
+  ],
+  "all_passed": true,
+  "original_pdf_hashes_verified": true,
+  "printed_footer_numbers_verified": true,
+  "multi_report_requires_selection": true,
+  "scope": "Local HTTP smoke test on the observed development cases; removed-page cases are covered separately by the evaluator."
+}

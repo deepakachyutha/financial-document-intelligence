@@ -1,0 +1,28 @@
+[
+  {
+    "Id": "sha256:c4f027ae62b306163742b7c389badd92a0f54b4d4a36f4f4c28f6c13658bf3c8",
+    "RepoTags": [
+      "finintel-validation-api:latest"
+    ],
+    "RepoDigests": [
+      "finintel-validation-api@sha256:c4f027ae62b306163742b7c389badd92a0f54b4d4a36f4f4c28f6c13658bf3c8"
+    ],
+    "Architecture": "arm64",
+    "Os": "linux",
+    "Size": 114938617,
+    "Created": "2026-10-15T11:39:40.666247047Z"
+  },
+  {
+    "Id": "sha256:7b822b0aac60967beb1ea5e576b8602c94c300a157d187f385ae3e0da199b90a",
+    "RepoTags": [
+      "pgvector/pgvector:pg16"
+    ],
+    "RepoDigests": [
+      "pgvector/pgvector@sha256:7b822b0aac60967beb1ea5e576b8602c94c300a157d187f385ae3e0da199b90a"
+    ],
+    "Architecture": "arm64",
+    "Os": "linux",
+    "Size": 156730039,
+    "Created": "2026-10-01T17:33:25.455412722Z"
+  }
+]

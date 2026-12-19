@@ -1,0 +1,14 @@
+usage: finintel [-h]
+                {ingest,ask,evaluate-retrieval,evaluate-qa,load-postgres,serve}
+                ...
+
+positional arguments:
+  {ingest,ask,evaluate-retrieval,evaluate-qa,load-postgres,serve}
+    ingest              Parse a born-digital report PDF
+    ask                 Answer with the deterministic local planner
+    evaluate-retrieval  Evaluate held-out within-excerpt FinQA retrieval
+    evaluate-qa         Score a frozen PDF question manifest end to end
+    load-postgres       Store an immutable corpus and optional vectors
+
+options:
+  -h, --help            show this help message and exit

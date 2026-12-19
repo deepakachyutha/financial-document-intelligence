@@ -1,0 +1,167 @@
+{
+  "manifest": {
+    "case_manifest_sha256": "7f90ca8516d39244ed0f698c1650ded1b8743cd86a84fd1eb3671b257be99828",
+    "runtime_sha256": "c6e237d3cbdab6cb233e86b49288a6570ea1e11ccaf194b61a3c1620a7c81008",
+    "case_count": 100,
+    "report_count": 4,
+    "case_categories": {
+      "direct_figure": 36,
+      "margin": 24,
+      "revenue_growth": 8,
+      "margin_change": 12,
+      "incorrect_premise": 4,
+      "missing_year": 4,
+      "wrong_company": 4,
+      "missing_period": 4,
+      "missing_statement_page": 4
+    },
+    "definition": "100 template-authored end-to-end PDF questions across four companies not used to tune the Microsoft development demo. Labels transcribed by the coding agent from visually inspected income-statement pages before running inference. 84 answerable cases (including four incorrect-premise recalculations), 16 negative cases. This is a small, correlated engineering holdout, not an independently audited or representative financial-QA benchmark. No runtime changes after freezing this manifest.",
+    "model_revisions": {
+      "embedding": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "reranker": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+    },
+    "planner": "deterministic-v1",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "python": "3.11.5",
+    "corpora": {
+      "apple": {
+        "fingerprint": "a387bc0ecff70d46d3e3d19c18abcbc188bfb22b73465ef8fd410425511d7644",
+        "evidence": 1599,
+        "facts": 628,
+        "warnings": []
+      },
+      "nvidia": {
+        "fingerprint": "c34988bbb0866ceaa074db8544974c6751d693187a895137b095826906fb2f88",
+        "evidence": 4270,
+        "facts": 621,
+        "warnings": [
+          "Page 2 has little or no embedded text; OCR not applied",
+          "Page 4 has little or no embedded text; OCR not applied",
+          "Page 9 has little or no embedded text; OCR not applied",
+          "Page 10 has little or no embedded text; OCR not applied",
+          "Page 13 has little or no embedded text; OCR not applied"
+        ]
+      },
+      "coca_cola": {
+        "fingerprint": "2dc831c6187ab0f6808bf2cf2318152a1503d43b15d4482555c5ae4f4dd05d37",
+        "evidence": 2498,
+        "facts": 904,
+        "warnings": []
+      },
+      "walmart": {
+        "fingerprint": "ab3b1d89f6da100ce024e294a4ef377dd24d59ed19f4c5b6dad1307ed157d4cf",
+        "evidence": 1456,
+        "facts": 0,
+        "warnings": [
+          "Page 1 has little or no embedded text; OCR not applied"
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "bm25": {
+      "n": 100,
+      "answerable_n": 84,
+      "answered_answerable_n": 13,
+      "numerical_accuracy_answerable": 0.15476190476190477,
+      "numerical_accuracy_when_answered": 1.0,
+      "grounded_accuracy_answerable": 0.15476190476190477,
+      "safe_outcome_rate": 0.29,
+      "safe_outcome_ci95_by_report": [
+        0.16,
+        0.42
+      ],
+      "citation_precision_micro": 1.0,
+      "citation_completeness_answerable": 0.15476190476190477,
+      "abstention_precision": 0.1839080459770115,
+      "abstention_recall": 1.0,
+      "false_answer_rate": 0.0,
+      "answer_coverage": 0.13,
+      "p95_engine_ms": 7.096160743094513,
+      "latency_scope": "warm models, sequential in-process answering; PDF ingestion, indexing, startup and HTTP excluded",
+      "statuses": {
+        "insufficient_evidence": 79,
+        "answered": 13,
+        "needs_clarification": 8
+      }
+    },
+    "dense": {
+      "n": 100,
+      "answerable_n": 84,
+      "answered_answerable_n": 7,
+      "numerical_accuracy_answerable": 0.08333333333333333,
+      "numerical_accuracy_when_answered": 1.0,
+      "grounded_accuracy_answerable": 0.08333333333333333,
+      "safe_outcome_rate": 0.23,
+      "safe_outcome_ci95_by_report": [
+        0.16,
+        0.3
+      ],
+      "citation_precision_micro": 1.0,
+      "citation_completeness_answerable": 0.08333333333333333,
+      "abstention_precision": 0.17204301075268819,
+      "abstention_recall": 1.0,
+      "false_answer_rate": 0.0,
+      "answer_coverage": 0.07,
+      "p95_engine_ms": 26.928366943320665,
+      "latency_scope": "warm models, sequential in-process answering; PDF ingestion, indexing, startup and HTTP excluded",
+      "statuses": {
+        "insufficient_evidence": 85,
+        "answered": 7,
+        "needs_clarification": 8
+      }
+    },
+    "hybrid": {
+      "n": 100,
+      "answerable_n": 84,
+      "answered_answerable_n": 12,
+      "numerical_accuracy_answerable": 0.14285714285714285,
+      "numerical_accuracy_when_answered": 1.0,
+      "grounded_accuracy_answerable": 0.14285714285714285,
+      "safe_outcome_rate": 0.28,
+      "safe_outcome_ci95_by_report": [
+        0.16,
+        0.43
+      ],
+      "citation_precision_micro": 1.0,
+      "citation_completeness_answerable": 0.14285714285714285,
+      "abstention_precision": 0.18181818181818182,
+      "abstention_recall": 1.0,
+      "false_answer_rate": 0.0,
+      "answer_coverage": 0.12,
+      "p95_engine_ms": 30.39046248159138,
+      "latency_scope": "warm models, sequential in-process answering; PDF ingestion, indexing, startup and HTTP excluded",
+      "statuses": {
+        "insufficient_evidence": 79,
+        "answered": 12,
+        "needs_clarification": 9
+      }
+    },
+    "hybrid_rerank": {
+      "n": 100,
+      "answerable_n": 84,
+      "answered_answerable_n": 16,
+      "numerical_accuracy_answerable": 0.19047619047619047,
+      "numerical_accuracy_when_answered": 1.0,
+      "grounded_accuracy_answerable": 0.19047619047619047,
+      "safe_outcome_rate": 0.32,
+      "safe_outcome_ci95_by_report": [
+        0.16,
+        0.48
+      ],
+      "citation_precision_micro": 1.0,
+      "citation_completeness_answerable": 0.19047619047619047,
+      "abstention_precision": 0.19047619047619047,
+      "abstention_recall": 1.0,
+      "false_answer_rate": 0.0,
+      "answer_coverage": 0.16,
+      "p95_engine_ms": 462.4076514344779,
+      "latency_scope": "warm models, sequential in-process answering; PDF ingestion, indexing, startup and HTTP excluded",
+      "statuses": {
+        "insufficient_evidence": 72,
+        "answered": 16,
+        "needs_clarification": 12
+      }
+    }
+  }
+}

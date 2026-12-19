@@ -1,0 +1,11 @@
+{
+  "python": "3.11.17 (main, Oct  6 2026, 02:08:45) [GCC 14.2.0]",
+  "dependencies": {
+    "fastapi": "0.143.0",
+    "pymupdf": "1.28.2",
+    "psycopg": "3.3.6",
+    "pgvector": "0.5.1",
+    "numpy": "2.4.6",
+    "httpx": "0.28.1"
+  }
+}

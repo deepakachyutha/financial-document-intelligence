@@ -1,0 +1,325 @@
+{
+  "definition": "First test on a newly selected Target report with naturally corrupted embedded font mapping. One company, 12 template cases, nine answerable and three negative. Labels visually transcribed by the coding agent, not independently expert audited. Source selected after initial OCR implementation; raw-text quality-gate fix derived from Walmart was made before this inference run. Runtime frozen before this run. This small prospective check is not a representative benchmark.",
+  "frozen_runtime_sha256": "8c0945da0af1ffae2481d76b3699e048b35f8b37fc3d8e17aa05a12ab0522c4b",
+  "ocr": "auto",
+  "gold_policy": "Total revenue includes other revenue; values in millions USD. Physical statement page 46, printed page 40. Fiscal 2023 contains 53 weeks; ratios use reported unadjusted values.",
+  "reports": {
+    "target": {
+      "company": "Target",
+      "path": "../data/raw/target-2023.pdf",
+      "url": "https://corporate.target.com/getmedia/eba4c76f-a33f-4f4c-9dce-683e907ac4e1/2023-Annual-Report-Target-Corporation.pdf",
+      "sha256": "c24cc99baecb31b3567b60c117a68a3e039299351b8bf17cf4846b9aa059fa5c",
+      "gold_statement_page": 46,
+      "printed_page": "40"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "target-01",
+      "report_key": "target",
+      "question": "What was Target total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "107412000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total revenue",
+          "year": 2023,
+          "value": "107412000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-02",
+      "report_key": "target",
+      "question": "What was Target total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "109120000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Total revenue",
+          "year": 2022,
+          "value": "109120000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-03",
+      "report_key": "target",
+      "question": "What was Target operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "5707000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "5707000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-04",
+      "report_key": "target",
+      "question": "What was Target operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3848000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "3848000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-05",
+      "report_key": "target",
+      "question": "What was Target net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "4138000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net earnings",
+          "year": 2023,
+          "value": "4138000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-06",
+      "report_key": "target",
+      "question": "What was Target net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "2780000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net earnings",
+          "year": 2022,
+          "value": "2780000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-07",
+      "report_key": "target",
+      "question": "What was Target operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "5.313186608572598964733921721967750344468",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "5707000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        },
+        {
+          "metric": "Total revenue",
+          "year": 2023,
+          "value": "107412000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-08",
+      "report_key": "target",
+      "question": "What was Target net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.852455963951886195210963393289390384687",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Net earnings",
+          "year": 2023,
+          "value": "4138000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        },
+        {
+          "metric": "Total revenue",
+          "year": 2023,
+          "value": "107412000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-09",
+      "report_key": "target",
+      "question": "What was Target operating margin in 2023 compared with 2022?",
+      "category": "margin_change",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "5.313186608572598964733921721967750344468",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "3.526392961876832844574780058651026392962",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "1.786793646695766120159141663316723951506",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "metric": "Operating income",
+          "year": 2023,
+          "value": "5707000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        },
+        {
+          "metric": "Total revenue",
+          "year": 2023,
+          "value": "107412000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        },
+        {
+          "metric": "Operating income",
+          "year": 2022,
+          "value": "3848000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        },
+        {
+          "metric": "Total revenue",
+          "year": 2022,
+          "value": "109120000000",
+          "unit": "money",
+          "currency": "USD",
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-10",
+      "report_key": "target",
+      "question": "What was Target operating margin in 2035?",
+      "category": "missing_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-11",
+      "report_key": "target",
+      "question": "What was Contoso's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": []
+    },
+    {
+      "case_id": "target-12",
+      "report_key": "target",
+      "question": "What was Target operating margin in 2023?",
+      "category": "missing_statement_page",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        46
+      ]
+    }
+  ]
+}

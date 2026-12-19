@@ -1,0 +1,1 @@
+Host source installation was interrupted during dependency-file reads. No completed host installation is claimed. The final wheel build, experiment entrypoint, both frozen input sets and review checker passed in Docker; see package-build-docker-final.txt.

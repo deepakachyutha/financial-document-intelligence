@@ -1,0 +1,39 @@
+name: checks
+on: [push, pull_request]
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -c requirements-tested.txt '.[dev]'
+      - run: ruff check src tests scripts
+      - run: ruff format --check src tests scripts
+      - run: python scripts/download_ocr.py
+      - run: pytest -q
+        env:
+          TESSDATA_PREFIX: ${{ github.workspace }}/data/tessdata
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: finintel_test
+          POSTGRES_USER: finintel
+          POSTGRES_PASSWORD: test-only
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U finintel -d finintel_test"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -c requirements-tested.txt '.[dev,postgres]'
+      - run: pytest -q -m integration
+        env:
+          TEST_DATABASE_URL: postgresql://finintel:test-only@localhost:5432/finintel_test

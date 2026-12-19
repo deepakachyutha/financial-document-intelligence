@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "case_count": 8,
+  "arms": [
+    "direct_rag",
+    "program"
+  ],
+  "required_requests": 16,
+  "paid_requests_made": 0,
+  "method": "bm25",
+  "model_revisions": {
+    "embedding": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "reranker": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+  },
+  "inference_runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+  "experiment_sha256": "dfa5e3efea7e9ca7bb763288d1ca6a44ccaad5f885e6fcdf643fcc84459f53b5",
+  "case_manifest_sha256": "b0fe9f4f1edd8c6c6b273301cb96736c76dbd4a916d9c44eda38335309ffad57",
+  "contexts_sha256": "bbb33a7e312c177100f3b721e5abb7c82d234ef955887e16ac69330ac4ef5c23",
+  "labels_sha256": "b0fe9f4f1edd8c6c6b273301cb96736c76dbd4a916d9c44eda38335309ffad57",
+  "corpora": {
+    "apple": "21e6e1922699d1a2d7178050ed3b5fc31a24e2f4437b0638211bfb816338e1ab",
+    "nvidia": "f63582165b8496987265fd492d6bb178fcb4f7aff9625400066040a6fe41e859",
+    "coca_cola": "3398d3efcee13c00e4566f38ec60a9cad44e2699ab002d374c19d7e3fdfa0872",
+    "walmart": "e2475e6b3c3bfb512a149be186a7d39cf844f8485ac5206dcf8b9cea6cca94eb"
+  },
+  "definition": "Paired development comparison; identical evidence/facts, model, effort and output-token cap. Direct RAG computes answers; program arm uses validated Decimal arithmetic. JSON formatting enables scoring in both arms.",
+  "source_evaluation_definition": "Eight-case development pilot for the controlled RAG comparison. Fixed case IDs 01 and 22 for each original report, selected without filtering model outcomes; no live calls made at preparation.",
+  "python": "3.11.5"
+}

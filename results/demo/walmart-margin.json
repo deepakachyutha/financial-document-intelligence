@@ -1,0 +1,416 @@
+{
+  "status": "answered",
+  "question": "What was Walmart net margin in 2023 compared with 2022?",
+  "message": "FY2023 net margin: 1.85 percent; FY2022 net margin: 2.43 percent; Margin change FY2022 to FY2023: -0.59 percentage points",
+  "calculations": [
+    {
+      "step_id": "value_2023",
+      "label": "FY2023 net margin",
+      "operation": "ratio_percent",
+      "formula": "(11292000000 / 611289000000) \u00d7 100",
+      "display_value": "1.85",
+      "result": {
+        "value": "1.847244102216791075906813307617182707361",
+        "unit": "percent",
+        "currency": null,
+        "fact_ids": [
+          "88e947f9fe2a591400daa24a:c1",
+          "6a5d538d633061ba92320e23:c1"
+        ]
+      }
+    },
+    {
+      "step_id": "value_2022",
+      "label": "FY2022 net margin",
+      "operation": "ratio_percent",
+      "formula": "(13940000000 / 572754000000) \u00d7 100",
+      "display_value": "2.43",
+      "result": {
+        "value": "2.433854674083463406628325598773644531509",
+        "unit": "percent",
+        "currency": null,
+        "fact_ids": [
+          "88e947f9fe2a591400daa24a:c2",
+          "6a5d538d633061ba92320e23:c2"
+        ]
+      }
+    },
+    {
+      "step_id": "change",
+      "label": "Margin change FY2022 to FY2023",
+      "operation": "percentage_point_change",
+      "formula": "1.847244102216791075906813307617182707361 - 2.433854674083463406628325598773644531509",
+      "display_value": "-0.59",
+      "result": {
+        "value": "-0.586610571866672330721512291156461824148",
+        "unit": "percentage_points",
+        "currency": null,
+        "fact_ids": [
+          "88e947f9fe2a591400daa24a:c1",
+          "6a5d538d633061ba92320e23:c1",
+          "88e947f9fe2a591400daa24a:c2",
+          "6a5d538d633061ba92320e23:c2"
+        ]
+      }
+    }
+  ],
+  "output_steps": [
+    "value_2023",
+    "value_2022",
+    "change"
+  ],
+  "citations": [
+    {
+      "fact": {
+        "fact_id": "6a5d538d633061ba92320e23:c1",
+        "evidence_id": "6a5d538d633061ba92320e23",
+        "metric": "Total revenues",
+        "raw": "611,289",
+        "value": "611289",
+        "year": 2023,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 1
+      },
+      "evidence": {
+        "evidence_id": "6a5d538d633061ba92320e23",
+        "document_id": "73635ff295eb48e9696fee32",
+        "kind": "table_row",
+        "text": "Total revenues: 2023 = 611,289; 2022 = 572,754; 2021 = 559,151",
+        "location": {
+          "pdf_page": 56,
+          "printed_page": "54",
+          "bbox": [
+            91.44000244140625,
+            130.79998779296875,
+            549.3649291992188,
+            137.5267333984375
+          ],
+          "table_id": "p56-aligned",
+          "row_index": 2,
+          "dataset_locator": null
+        },
+        "heading": "CONSOLIDATED STATEMENTS OF INCOME. USD; scale 1000000.",
+        "cells": [
+          "Total revenues",
+          "611,289",
+          "572,754",
+          "559,151"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "ocr",
+          "engine": "pymupdf-1.28.2/tesseract",
+          "language": "eng",
+          "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+          "dpi": 300,
+          "verification_dpi": 400,
+          "validation": "dual_pass_agreement"
+        }
+      },
+      "source": {
+        "document_id": "73635ff295eb48e9696fee32",
+        "title": "nyse_wmt-2023",
+        "company": "Walmart",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "d39b2720ae91248b6fe960213cc7d31f9a1f2870654606ff53ba2eefa05e7296",
+        "source_url": "https://stock.walmart.com/_assets/_1a9b2ecde815f476eb7ba08b9c77bd49/walmart/sec/0000104169-23-000037/walmartannualreport2023.pdf",
+        "source_type": "pdf",
+        "page_count": 100,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    },
+    {
+      "fact": {
+        "fact_id": "6a5d538d633061ba92320e23:c2",
+        "evidence_id": "6a5d538d633061ba92320e23",
+        "metric": "Total revenues",
+        "raw": "572,754",
+        "value": "572754",
+        "year": 2022,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 2
+      },
+      "evidence": {
+        "evidence_id": "6a5d538d633061ba92320e23",
+        "document_id": "73635ff295eb48e9696fee32",
+        "kind": "table_row",
+        "text": "Total revenues: 2023 = 611,289; 2022 = 572,754; 2021 = 559,151",
+        "location": {
+          "pdf_page": 56,
+          "printed_page": "54",
+          "bbox": [
+            91.44000244140625,
+            130.79998779296875,
+            549.3649291992188,
+            137.5267333984375
+          ],
+          "table_id": "p56-aligned",
+          "row_index": 2,
+          "dataset_locator": null
+        },
+        "heading": "CONSOLIDATED STATEMENTS OF INCOME. USD; scale 1000000.",
+        "cells": [
+          "Total revenues",
+          "611,289",
+          "572,754",
+          "559,151"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "ocr",
+          "engine": "pymupdf-1.28.2/tesseract",
+          "language": "eng",
+          "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+          "dpi": 300,
+          "verification_dpi": 400,
+          "validation": "dual_pass_agreement"
+        }
+      },
+      "source": {
+        "document_id": "73635ff295eb48e9696fee32",
+        "title": "nyse_wmt-2023",
+        "company": "Walmart",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "d39b2720ae91248b6fe960213cc7d31f9a1f2870654606ff53ba2eefa05e7296",
+        "source_url": "https://stock.walmart.com/_assets/_1a9b2ecde815f476eb7ba08b9c77bd49/walmart/sec/0000104169-23-000037/walmartannualreport2023.pdf",
+        "source_type": "pdf",
+        "page_count": 100,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    },
+    {
+      "fact": {
+        "fact_id": "88e947f9fe2a591400daa24a:c1",
+        "evidence_id": "88e947f9fe2a591400daa24a",
+        "metric": "Consolidated net income",
+        "raw": "11,292",
+        "value": "11292",
+        "year": 2023,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 1
+      },
+      "evidence": {
+        "evidence_id": "88e947f9fe2a591400daa24a",
+        "document_id": "73635ff295eb48e9696fee32",
+        "kind": "table_row",
+        "text": "Consolidated net income: 2023 = 11,292; 2022 = 13,940; 2021 = 13,706",
+        "location": {
+          "pdf_page": 56,
+          "printed_page": "54",
+          "bbox": [
+            63.599945068359375,
+            285.3599853515625,
+            550.2288208007812,
+            291.8464660644531
+          ],
+          "table_id": "p56-aligned",
+          "row_index": 13,
+          "dataset_locator": null
+        },
+        "heading": "CONSOLIDATED STATEMENTS OF INCOME. USD; scale 1000000.",
+        "cells": [
+          "Consolidated net income",
+          "11,292",
+          "13,940",
+          "13,706"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "ocr",
+          "engine": "pymupdf-1.28.2/tesseract",
+          "language": "eng",
+          "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+          "dpi": 300,
+          "verification_dpi": 400,
+          "validation": "dual_pass_agreement"
+        }
+      },
+      "source": {
+        "document_id": "73635ff295eb48e9696fee32",
+        "title": "nyse_wmt-2023",
+        "company": "Walmart",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "d39b2720ae91248b6fe960213cc7d31f9a1f2870654606ff53ba2eefa05e7296",
+        "source_url": "https://stock.walmart.com/_assets/_1a9b2ecde815f476eb7ba08b9c77bd49/walmart/sec/0000104169-23-000037/walmartannualreport2023.pdf",
+        "source_type": "pdf",
+        "page_count": 100,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    },
+    {
+      "fact": {
+        "fact_id": "88e947f9fe2a591400daa24a:c2",
+        "evidence_id": "88e947f9fe2a591400daa24a",
+        "metric": "Consolidated net income",
+        "raw": "13,940",
+        "value": "13940",
+        "year": 2022,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 2
+      },
+      "evidence": {
+        "evidence_id": "88e947f9fe2a591400daa24a",
+        "document_id": "73635ff295eb48e9696fee32",
+        "kind": "table_row",
+        "text": "Consolidated net income: 2023 = 11,292; 2022 = 13,940; 2021 = 13,706",
+        "location": {
+          "pdf_page": 56,
+          "printed_page": "54",
+          "bbox": [
+            63.599945068359375,
+            285.3599853515625,
+            550.2288208007812,
+            291.8464660644531
+          ],
+          "table_id": "p56-aligned",
+          "row_index": 13,
+          "dataset_locator": null
+        },
+        "heading": "CONSOLIDATED STATEMENTS OF INCOME. USD; scale 1000000.",
+        "cells": [
+          "Consolidated net income",
+          "11,292",
+          "13,940",
+          "13,706"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "ocr",
+          "engine": "pymupdf-1.28.2/tesseract",
+          "language": "eng",
+          "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+          "dpi": 300,
+          "verification_dpi": 400,
+          "validation": "dual_pass_agreement"
+        }
+      },
+      "source": {
+        "document_id": "73635ff295eb48e9696fee32",
+        "title": "nyse_wmt-2023",
+        "company": "Walmart",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "d39b2720ae91248b6fe960213cc7d31f9a1f2870654606ff53ba2eefa05e7296",
+        "source_url": "https://stock.walmart.com/_assets/_1a9b2ecde815f476eb7ba08b9c77bd49/walmart/sec/0000104169-23-000037/walmartannualreport2023.pdf",
+        "source_type": "pdf",
+        "page_count": 100,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    }
+  ],
+  "retrieved": [
+    {
+      "evidence_id": "88e947f9fe2a591400daa24a",
+      "score": 0.03131881575727918,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "cd69f85f507dfe5f7b8f6323",
+      "score": 0.03125763125763126,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "6a5d538d633061ba92320e23",
+      "score": 0.01639344262295082,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "4906e7d980061752731b844e",
+      "score": 0.016129032258064516,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "506c22e5c30ce288c8672210",
+      "score": 0.016129032258064516,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "b3245a64b6c712ba8e85699b",
+      "score": 0.015873015873015872,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "2df8589811f030113e21b611",
+      "score": 0.015625,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "79898ebbf263612b56245a4f",
+      "score": 0.015625,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "39b17e63d78f4db6230b4aed",
+      "score": 0.015384615384615385,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "83148b4a161aebf2ca303569",
+      "score": 0.015151515151515152,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "eb59f8516bc7b100f7034d9f",
+      "score": 0.015151515151515152,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "48f60104e5f2e34f5073cf9e",
+      "score": 0.014925373134328358,
+      "method": "bm25:query_fusion"
+    }
+  ],
+  "corpus_fingerprint": "da5e9feb397ac2b02e2e17dacf45fb3c2f9c5ae8ababf803ccc307cb3e690c1f",
+  "planner": "deterministic-v1",
+  "timings_ms": {
+    "retrieval": 4.929707999963284,
+    "planning": 0.11654199988697655,
+    "validation_and_calculation": 0.44704200013256923,
+    "total": 5.61399999992318
+  },
+  "usage": {},
+  "limitations": [
+    "Rounded display: 2 decimals; calculations retain Decimal precision.",
+    "The selected report defines the company and accounting version.",
+    "OCR figures agreed at two resolutions; shared recognition errors remain possible. Review the cited page."
+  ]
+}

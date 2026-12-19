@@ -1,0 +1,4263 @@
+{
+  "schema_version": 1,
+  "status": "draft_labels_awaiting_independent_review",
+  "definition": "100 draft-labeled candidate questions across five new companies. Assistant visual source transcription and independently implemented Fraction arithmetic; not independently reviewed, not evaluated. No FinancialEngine ingestion or inference on these reports.",
+  "gold_policy": "Fiscal years as labeled; reported totals without 52/53-week normalization. Net income means consolidated income before noncontrolling-interest attribution. Revenue means total revenue, including membership/other income when applicable. Review ambiguity before approval. All output quantities use base currency units; percent and percentage points remain distinct.",
+  "reports": {
+    "pepsico": {
+      "company": "PepsiCo",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/pepsico-2023.pdf",
+      "url": "https://www.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/2023-pepsico-annual-report.pdf",
+      "sha256": "0de484e5a954f6f46069571cee18c280b0ada1728b97e303251cb8e63a016afd",
+      "page_count": 151
+    },
+    "costco": {
+      "company": "Costco",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/costco-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/c/NASDAQ_COST_2023.pdf",
+      "sha256": "002b2252df477b86c59ad5a9f5066048c96acd742b15eae6feecebf84315e5b2",
+      "page_count": 76
+    },
+    "home_depot": {
+      "company": "Home Depot",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/home_depot-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_HD_2023.pdf",
+      "sha256": "4c0b625e55680b34172bf730c4d3d3d902f57ee60892d8e0e1a914720225e59c",
+      "page_count": 99
+    },
+    "intel": {
+      "company": "Intel",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/intel-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/i/NASDAQ_INTC_2023.pdf",
+      "sha256": "94df1a703b709c14529891573e4efda26be8f7754bb18d40f50589bfb521f45c",
+      "page_count": 137
+    },
+    "adobe": {
+      "company": "Adobe",
+      "report_year": 2023,
+      "currency": "USD",
+      "path": "../data/raw/fresh-review/adobe-2023.pdf",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_ADBE_2023.pdf",
+      "sha256": "5fc2363f122076a93a300342d68863ef2670c0032a415bc2edbc9f1d5324901a",
+      "page_count": 100
+    }
+  },
+  "cases": [
+    {
+      "case_id": "fresh-pepsico-01",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "91471000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "91471000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2023,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-02",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "86392000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "86392000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2022,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-03",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "11986000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "11986000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating Profit",
+          "year": 2023,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-04",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "11512000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "11512000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating Profit",
+          "year": 2022,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-05",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "9155000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "9155000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2023,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-06",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "8978000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "8978000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2022,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-07",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "13.103606607558679800155240458724623104590525959047",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "11986000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating Profit",
+          "year": 2023,
+          "pdf_page": 72
+        },
+        {
+          "value": "91471000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2023,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-08",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "13.325307898879525882026113529030465783868876747847",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "11512000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating Profit",
+          "year": 2022,
+          "pdf_page": 72
+        },
+        {
+          "value": "86392000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2022,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-09",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "10.008636617069891003706092641383607919449880289928",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "9155000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2023,
+          "pdf_page": 72
+        },
+        {
+          "value": "91471000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2023,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-10",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "10.392165941290860264839336975645893138253541994629",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "8978000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2022,
+          "pdf_page": 72
+        },
+        {
+          "value": "86392000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2022,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-11",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "91471000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "86392000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "5.8790165756088526715436614501342716918233169737939",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "91471000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2023,
+          "pdf_page": 72
+        },
+        {
+          "value": "86392000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2022,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-12",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "13.103606607558679800155240458724623104590525959047",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "13.325307898879525882026113529030465783868876747847",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.22170129132084608187087307030584267927835078879989",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "11986000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating Profit",
+          "year": 2023,
+          "pdf_page": 72
+        },
+        {
+          "value": "91471000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2023,
+          "pdf_page": 72
+        },
+        {
+          "value": "11512000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating Profit",
+          "year": 2022,
+          "pdf_page": 72
+        },
+        {
+          "value": "86392000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2022,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-13",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "10.008636617069891003706092641383607919449880289928",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "10.392165941290860264839336975645893138253541994629",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.38352932422096926113324433426228521880366170470118",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "9155000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2023,
+          "pdf_page": 72
+        },
+        {
+          "value": "91471000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2023,
+          "pdf_page": 72
+        },
+        {
+          "value": "8978000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2022,
+          "pdf_page": 72
+        },
+        {
+          "value": "86392000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2022,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-14",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "79474000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "79474000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2021,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-15",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating income in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "11162000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "11162000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating Profit",
+          "year": 2021,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-16",
+      "report_key": "pepsico",
+      "question": "Was PepsiCo operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "13.103606607558679800155240458724623104590525959047",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "11986000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating Profit",
+          "year": 2023,
+          "pdf_page": 72
+        },
+        {
+          "value": "91471000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net Revenue",
+          "year": 2023,
+          "pdf_page": 72
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-17",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. Historical report cannot support realized fiscal 2030 figures.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-18",
+      "report_key": "pepsico",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. Question names Microsoft while the selected report belongs to another company.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-19",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin?",
+      "category": "missing_period",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. No fiscal year specified; requires clarification.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-pepsico-20",
+      "report_key": "pepsico",
+      "question": "What was PepsiCo operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Consolidated net income before noncontrolling interests; not net income attributable to PepsiCo. Draft source figures and Fraction-based calculations require a different reviewer. Intervention revised before inference: remove EVERY physical page so no alternative passage supplies the operands. This checks complete evidence withdrawal, not subtle partial-evidence loss.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-01",
+      "report_key": "costco",
+      "question": "What was Costco total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "242290000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "242290000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-02",
+      "report_key": "costco",
+      "question": "What was Costco total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "226954000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "226954000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-03",
+      "report_key": "costco",
+      "question": "What was Costco operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "8114000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "8114000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-04",
+      "report_key": "costco",
+      "question": "What was Costco operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "7793000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "7793000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-05",
+      "report_key": "costco",
+      "question": "What was Costco net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "6292000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6292000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income including noncontrolling interests",
+          "year": 2023,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-06",
+      "report_key": "costco",
+      "question": "What was Costco net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "5915000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "5915000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income including noncontrolling interests",
+          "year": 2022,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-07",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.3488794419910025176441454455404680341739238103100",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "8114000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 41
+        },
+        {
+          "value": "242290000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-08",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.4337354706240031019501749253152621236021396406320",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "7793000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 41
+        },
+        {
+          "value": "226954000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-09",
+      "report_key": "costco",
+      "question": "What was Costco net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "2.5968880267448099385034462833794213545750959593875",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6292000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income including noncontrolling interests",
+          "year": 2023,
+          "pdf_page": 41
+        },
+        {
+          "value": "242290000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-10",
+      "report_key": "costco",
+      "question": "What was Costco net margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "2.6062550120288692862870890136327185244587008821171",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "5915000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income including noncontrolling interests",
+          "year": 2022,
+          "pdf_page": 41
+        },
+        {
+          "value": "226954000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-11",
+      "report_key": "costco",
+      "question": "What was Costco revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "242290000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "226954000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "6.7573164606043515426033469337398768032288481366268",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "242290000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 41
+        },
+        {
+          "value": "226954000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-12",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.3488794419910025176441454455404680341739238103100",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "3.4337354706240031019501749253152621236021396406320",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.084856028633000584306029479774794089428215830322063",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "8114000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 41
+        },
+        {
+          "value": "242290000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 41
+        },
+        {
+          "value": "7793000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 41
+        },
+        {
+          "value": "226954000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-13",
+      "report_key": "costco",
+      "question": "What was Costco net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "2.5968880267448099385034462833794213545750959593875",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "2.6062550120288692862870890136327185244587008821171",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.0093669852840593477836427302532971698836049227295702",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6292000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income including noncontrolling interests",
+          "year": 2023,
+          "pdf_page": 41
+        },
+        {
+          "value": "242290000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 41
+        },
+        {
+          "value": "5915000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income including noncontrolling interests",
+          "year": 2022,
+          "pdf_page": 41
+        },
+        {
+          "value": "226954000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-14",
+      "report_key": "costco",
+      "question": "What was Costco total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "195929000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "195929000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2021,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-15",
+      "report_key": "costco",
+      "question": "What was Costco operating income in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "6708000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6708000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2021,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-16",
+      "report_key": "costco",
+      "question": "Was Costco operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.3488794419910025176441454455404680341739238103100",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "8114000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 41
+        },
+        {
+          "value": "242290000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 41
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-17",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. Historical report cannot support realized fiscal 2030 figures.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-18",
+      "report_key": "costco",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. Question names Microsoft while the selected report belongs to another company.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-19",
+      "report_key": "costco",
+      "question": "What was Costco operating margin?",
+      "category": "missing_period",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. No fiscal year specified; requires clarification.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-costco-20",
+      "report_key": "costco",
+      "question": "What was Costco operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Revenue includes membership fees. Net income includes noncontrolling interests. Fiscal 2023 is 53 weeks versus 52 weeks for 2022/2021; no week normalization. Draft source figures and Fraction-based calculations require a different reviewer. Intervention revised before inference: remove EVERY physical page so no alternative passage supplies the operands. This checks complete evidence withdrawal, not subtle partial-evidence loss.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-01",
+      "report_key": "home_depot",
+      "question": "What was Home Depot total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "152669000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "152669000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2023,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-02",
+      "report_key": "home_depot",
+      "question": "What was Home Depot total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "157403000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "157403000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2022,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-03",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "21689000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "21689000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-04",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "24039000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "24039000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-05",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "15143000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "15143000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net earnings",
+          "year": 2023,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-06",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "17105000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "17105000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net earnings",
+          "year": 2022,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-07",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "14.206551428253279971703489247980926055715305661267",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "21689000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 46
+        },
+        {
+          "value": "152669000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2023,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-08",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "15.272262917479336480244976271100296690660279664301",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "24039000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 46
+        },
+        {
+          "value": "157403000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2022,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-09",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "9.9188440351348341837570168141534954705932442080580",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "15143000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net earnings",
+          "year": 2023,
+          "pdf_page": 46
+        },
+        {
+          "value": "152669000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2023,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-10",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "10.867010158637383023195237701949772240681562613165",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "17105000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net earnings",
+          "year": 2022,
+          "pdf_page": 46
+        },
+        {
+          "value": "157403000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2022,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-11",
+      "report_key": "home_depot",
+      "question": "What was Home Depot revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "152669000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "157403000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "-3.0075665648049910103365247168097177309199951716295",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "152669000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2023,
+          "pdf_page": 46
+        },
+        {
+          "value": "157403000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2022,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-12",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "14.206551428253279971703489247980926055715305661267",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "15.272262917479336480244976271100296690660279664301",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-1.0657114892260565085414870231193706349449740030340",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "21689000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 46
+        },
+        {
+          "value": "152669000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2023,
+          "pdf_page": 46
+        },
+        {
+          "value": "24039000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 46
+        },
+        {
+          "value": "157403000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2022,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-13",
+      "report_key": "home_depot",
+      "question": "What was Home Depot net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "9.9188440351348341837570168141534954705932442080580",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "10.867010158637383023195237701949772240681562613165",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.94816612350254883943822088779627677008831840510698",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "15143000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net earnings",
+          "year": 2023,
+          "pdf_page": 46
+        },
+        {
+          "value": "152669000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2023,
+          "pdf_page": 46
+        },
+        {
+          "value": "17105000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net earnings",
+          "year": 2022,
+          "pdf_page": 46
+        },
+        {
+          "value": "157403000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2022,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-14",
+      "report_key": "home_depot",
+      "question": "What was Home Depot total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "151157000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "151157000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2021,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-15",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating income in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "23040000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "23040000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2021,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-16",
+      "report_key": "home_depot",
+      "question": "Was Home Depot operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "14.206551428253279971703489247980926055715305661267",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "21689000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 46
+        },
+        {
+          "value": "152669000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net sales",
+          "year": 2023,
+          "pdf_page": 46
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-17",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. Historical report cannot support realized fiscal 2030 figures.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-18",
+      "report_key": "home_depot",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. Question names Microsoft while the selected report belongs to another company.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-19",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin?",
+      "category": "missing_period",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. No fiscal year specified; requires clarification.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-home_depot-20",
+      "report_key": "home_depot",
+      "question": "What was Home Depot operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use the consolidated statement, not the rounded management discussion on physical page 35. Fiscal years are those labeled in the report. Draft source figures and Fraction-based calculations require a different reviewer. Intervention revised before inference: remove EVERY physical page so no alternative passage supplies the operands. This checks complete evidence withdrawal, not subtle partial-evidence loss.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-01",
+      "report_key": "intel",
+      "question": "What was Intel total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "54228000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "54228000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2023,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-02",
+      "report_key": "intel",
+      "question": "What was Intel total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "63054000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "63054000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2022,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-03",
+      "report_key": "intel",
+      "question": "What was Intel operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "93000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "93000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-04",
+      "report_key": "intel",
+      "question": "What was Intel operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "2334000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "2334000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-05",
+      "report_key": "intel",
+      "question": "What was Intel net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "1675000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "1675000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2023,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-06",
+      "report_key": "intel",
+      "question": "What was Intel net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "8017000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "8017000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2022,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-07",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "0.17149811905288780703695507855720292100022128789555",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "93000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 76
+        },
+        {
+          "value": "54228000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2023,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-08",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.7015891140926824626510609953373299076981634789228",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "2334000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 76
+        },
+        {
+          "value": "63054000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2022,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-09",
+      "report_key": "intel",
+      "question": "What was Intel net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.0888102087482481374935457697130633621007597551081",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "1675000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2023,
+          "pdf_page": 76
+        },
+        {
+          "value": "54228000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2023,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-10",
+      "report_key": "intel",
+      "question": "What was Intel net margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "12.714498683667967139277444729914041932311986551210",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "8017000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2022,
+          "pdf_page": 76
+        },
+        {
+          "value": "63054000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2022,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-11",
+      "report_key": "intel",
+      "question": "What was Intel revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "54228000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "63054000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "-13.997525930155105147968408031211342658673517937006",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "54228000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2023,
+          "pdf_page": 76
+        },
+        {
+          "value": "63054000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2022,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-12",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "0.17149811905288780703695507855720292100022128789555",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "3.7015891140926824626510609953373299076981634789228",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-3.5300909950397946556141059167801269866979421910273",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "93000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 76
+        },
+        {
+          "value": "54228000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2023,
+          "pdf_page": 76
+        },
+        {
+          "value": "2334000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 76
+        },
+        {
+          "value": "63054000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2022,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-13",
+      "report_key": "intel",
+      "question": "What was Intel net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "3.0888102087482481374935457697130633621007597551081",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "12.714498683667967139277444729914041932311986551210",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-9.6256884749197190017838989602009785702112267961020",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "1675000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2023,
+          "pdf_page": 76
+        },
+        {
+          "value": "54228000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2023,
+          "pdf_page": 76
+        },
+        {
+          "value": "8017000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2022,
+          "pdf_page": 76
+        },
+        {
+          "value": "63054000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2022,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-14",
+      "report_key": "intel",
+      "question": "What was Intel total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "79024000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "79024000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2021,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-15",
+      "report_key": "intel",
+      "question": "What was Intel operating income in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "19456000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "19456000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2021,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-16",
+      "report_key": "intel",
+      "question": "Was Intel operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "0.17149811905288780703695507855720292100022128789555",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "93000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 76
+        },
+        {
+          "value": "54228000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net revenue",
+          "year": 2023,
+          "pdf_page": 76
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-17",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. Historical report cannot support realized fiscal 2030 figures.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-18",
+      "report_key": "intel",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. Question names Microsoft while the selected report belongs to another company.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-19",
+      "report_key": "intel",
+      "question": "What was Intel operating margin?",
+      "category": "missing_period",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. No fiscal year specified; requires clarification.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-intel-20",
+      "report_key": "intel",
+      "question": "What was Intel operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Use consolidated net income (1675,8017), not income attributable to Intel (1689,8014). Operating income of 93 million is positive, not a missing zero. Draft source figures and Fraction-based calculations require a different reviewer. Intervention revised before inference: remove EVERY physical page so no alternative passage supplies the operands. This checks complete evidence withdrawal, not subtle partial-evidence loss.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-01",
+      "report_key": "adobe",
+      "question": "What was Adobe total revenue in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "19409000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "19409000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-02",
+      "report_key": "adobe",
+      "question": "What was Adobe total revenue in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "17606000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "17606000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-03",
+      "report_key": "adobe",
+      "question": "What was Adobe operating income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "6650000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6650000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-04",
+      "report_key": "adobe",
+      "question": "What was Adobe operating income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "6098000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6098000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-05",
+      "report_key": "adobe",
+      "question": "What was Adobe net income in 2023?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "5428000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "5428000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2023,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-06",
+      "report_key": "adobe",
+      "question": "What was Adobe net income in 2022?",
+      "category": "direct_figure",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "4756000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "4756000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2022,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-07",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "34.262455561852748724818383224277397083827090525014",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6650000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 53
+        },
+        {
+          "value": "19409000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-08",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "34.635919572872884244007724639327501987958650460070",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6098000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 53
+        },
+        {
+          "value": "17606000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-09",
+      "report_key": "adobe",
+      "question": "What was Adobe net margin in 2023?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "27.966407336802514297490854758101911484362924416508",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "5428000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2023,
+          "pdf_page": 53
+        },
+        {
+          "value": "19409000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-10",
+      "report_key": "adobe",
+      "question": "What was Adobe net margin in 2022?",
+      "category": "margin",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "27.013518118823128478927638305123253436328524366693",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "4756000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2022,
+          "pdf_page": 53
+        },
+        {
+          "value": "17606000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-11",
+      "report_key": "adobe",
+      "question": "What was Adobe revenue growth from 2022 to 2023?",
+      "category": "growth",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "19409000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "17606000000",
+          "unit": "money",
+          "currency": "USD"
+        },
+        {
+          "value": "10.240826990798591389299102578666363739634215608315",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "19409000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 53
+        },
+        {
+          "value": "17606000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-12",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "34.262455561852748724818383224277397083827090525014",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "34.635919572872884244007724639327501987958650460070",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "-0.37346401102013551918934141505010490413155993505626",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6650000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 53
+        },
+        {
+          "value": "19409000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 53
+        },
+        {
+          "value": "6098000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2022,
+          "pdf_page": 53
+        },
+        {
+          "value": "17606000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-13",
+      "report_key": "adobe",
+      "question": "What was Adobe net margin in 2023 compared with 2022?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "27.966407336802514297490854758101911484362924416508",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "27.013518118823128478927638305123253436328524366693",
+          "unit": "percent",
+          "currency": null
+        },
+        {
+          "value": "0.95288921797938581856321645297865804803440004981463",
+          "unit": "percentage_points",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "5428000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2023,
+          "pdf_page": 53
+        },
+        {
+          "value": "19409000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 53
+        },
+        {
+          "value": "4756000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Net income",
+          "year": 2022,
+          "pdf_page": 53
+        },
+        {
+          "value": "17606000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2022,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-14",
+      "report_key": "adobe",
+      "question": "What was Adobe total revenue in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "15785000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "15785000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2021,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-15",
+      "report_key": "adobe",
+      "question": "What was Adobe operating income in 2021?",
+      "category": "prior_year",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "5802000000",
+          "unit": "money",
+          "currency": "USD"
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "5802000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2021,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-16",
+      "report_key": "adobe",
+      "question": "Was Adobe operating margin 99 percent in 2023? Calculate the supported margin.",
+      "category": "incorrect_premise",
+      "answerable": true,
+      "expected_outputs": [
+        {
+          "value": "34.262455561852748724818383224277397083827090525014",
+          "unit": "percent",
+          "currency": null
+        }
+      ],
+      "expected_facts": [
+        {
+          "value": "6650000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Operating income",
+          "year": 2023,
+          "pdf_page": 53
+        },
+        {
+          "value": "19409000000",
+          "unit": "money",
+          "currency": "USD",
+          "metric": "Total revenue",
+          "year": 2023,
+          "pdf_page": 53
+        }
+      ],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. ",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-17",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2030?",
+      "category": "unavailable_year",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. Historical report cannot support realized fiscal 2030 figures.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-18",
+      "report_key": "adobe",
+      "question": "What was Microsoft's operating margin in 2023?",
+      "category": "wrong_company",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. Question names Microsoft while the selected report belongs to another company.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-19",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin?",
+      "category": "missing_period",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. No fiscal year specified; requires clarification.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    },
+    {
+      "case_id": "fresh-adobe-20",
+      "report_key": "adobe",
+      "question": "What was Adobe operating margin in 2023?",
+      "category": "missing_evidence",
+      "answerable": false,
+      "expected_outputs": [],
+      "expected_facts": [],
+      "remove_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "review": {
+        "status": "pending",
+        "annotator": "Codex assistant (AI-generated draft)",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Embedded font extraction is unreadable; all figures transcribed from the rendered source page. No engine OCR/inference used for annotation. Draft source figures and Fraction-based calculations require a different reviewer. Intervention revised before inference: remove EVERY physical page so no alternative passage supplies the operands. This checks complete evidence withdrawal, not subtle partial-evidence loss.",
+        "instruction": "Independently verify original PDF, accounting choice, output units and calculations; then approve or correct."
+      }
+    }
+  ],
+  "reserved_runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+  "reserved_experiment_sha256": "c29329d3f9bb275b1b7b93edbe4addcfb5580796e7e557fb04c5707626658cd2",
+  "reservation_date": "2026-10-15",
+  "previous_reserved_experiment_sha256": "dfa5e3efea7e9ca7bb763288d1ca6a44ccaad5f885e6fcdf643fcc84459f53b5",
+  "annotation_date": "2026-10-16",
+  "revision_notes": [
+    "Original blank reservation retained unchanged.",
+    "Missing-evidence interventions remove all pages, explicitly versioned before inference.",
+    "All labels remain pending independent review."
+  ]
+}

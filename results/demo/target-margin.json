@@ -1,0 +1,416 @@
+{
+  "status": "answered",
+  "question": "What was Target operating margin in 2023 compared with 2022?",
+  "message": "FY2023 operating margin: 5.31 percent; FY2022 operating margin: 3.53 percent; Margin change FY2022 to FY2023: 1.79 percentage points",
+  "calculations": [
+    {
+      "step_id": "value_2023",
+      "label": "FY2023 operating margin",
+      "operation": "ratio_percent",
+      "formula": "(5707000000 / 107412000000) \u00d7 100",
+      "display_value": "5.31",
+      "result": {
+        "value": "5.313186608572598964733921721967750344468",
+        "unit": "percent",
+        "currency": null,
+        "fact_ids": [
+          "0e43ddef11b3a0aff1971156:c1",
+          "7dfa1e37a861c7a7eb23a0a5:c1"
+        ]
+      }
+    },
+    {
+      "step_id": "value_2022",
+      "label": "FY2022 operating margin",
+      "operation": "ratio_percent",
+      "formula": "(3848000000 / 109120000000) \u00d7 100",
+      "display_value": "3.53",
+      "result": {
+        "value": "3.526392961876832844574780058651026392962",
+        "unit": "percent",
+        "currency": null,
+        "fact_ids": [
+          "0e43ddef11b3a0aff1971156:c2",
+          "7dfa1e37a861c7a7eb23a0a5:c2"
+        ]
+      }
+    },
+    {
+      "step_id": "change",
+      "label": "Margin change FY2022 to FY2023",
+      "operation": "percentage_point_change",
+      "formula": "5.313186608572598964733921721967750344468 - 3.526392961876832844574780058651026392962",
+      "display_value": "1.79",
+      "result": {
+        "value": "1.786793646695766120159141663316723951506",
+        "unit": "percentage_points",
+        "currency": null,
+        "fact_ids": [
+          "0e43ddef11b3a0aff1971156:c1",
+          "7dfa1e37a861c7a7eb23a0a5:c1",
+          "0e43ddef11b3a0aff1971156:c2",
+          "7dfa1e37a861c7a7eb23a0a5:c2"
+        ]
+      }
+    }
+  ],
+  "output_steps": [
+    "value_2023",
+    "value_2022",
+    "change"
+  ],
+  "citations": [
+    {
+      "fact": {
+        "fact_id": "0e43ddef11b3a0aff1971156:c1",
+        "evidence_id": "0e43ddef11b3a0aff1971156",
+        "metric": "Operating income",
+        "raw": "5,707",
+        "value": "5707",
+        "year": 2023,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 1
+      },
+      "evidence": {
+        "evidence_id": "0e43ddef11b3a0aff1971156",
+        "document_id": "c03c42da6cff08d9ce3f76ce",
+        "kind": "table_row",
+        "text": "Operating income: 2023 = 5,707; 2022 = 3,848; 2021 = 8,946",
+        "location": {
+          "pdf_page": 46,
+          "printed_page": "40",
+          "bbox": [
+            52.55999755859375,
+            179.280029296875,
+            557.8618774414062,
+            188.6493682861328
+          ],
+          "table_id": "p46-aligned",
+          "row_index": 6,
+          "dataset_locator": null
+        },
+        "heading": "CONSOLIDATED STATEMENTS OF OPERATIONS. USD; scale 1000000.",
+        "cells": [
+          "Operating income",
+          "5,707",
+          "3,848",
+          "8,946"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "ocr",
+          "engine": "pymupdf-1.28.2/tesseract",
+          "language": "eng",
+          "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+          "dpi": 300,
+          "verification_dpi": 400,
+          "validation": "dual_pass_agreement"
+        }
+      },
+      "source": {
+        "document_id": "c03c42da6cff08d9ce3f76ce",
+        "title": "target-2023",
+        "company": "Target",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "c24cc99baecb31b3567b60c117a68a3e039299351b8bf17cf4846b9aa059fa5c",
+        "source_url": "https://corporate.target.com/getmedia/eba4c76f-a33f-4f4c-9dce-683e907ac4e1/2023-Annual-Report-Target-Corporation.pdf",
+        "source_type": "pdf",
+        "page_count": 82,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    },
+    {
+      "fact": {
+        "fact_id": "0e43ddef11b3a0aff1971156:c2",
+        "evidence_id": "0e43ddef11b3a0aff1971156",
+        "metric": "Operating income",
+        "raw": "3,848",
+        "value": "3848",
+        "year": 2022,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 2
+      },
+      "evidence": {
+        "evidence_id": "0e43ddef11b3a0aff1971156",
+        "document_id": "c03c42da6cff08d9ce3f76ce",
+        "kind": "table_row",
+        "text": "Operating income: 2023 = 5,707; 2022 = 3,848; 2021 = 8,946",
+        "location": {
+          "pdf_page": 46,
+          "printed_page": "40",
+          "bbox": [
+            52.55999755859375,
+            179.280029296875,
+            557.8618774414062,
+            188.6493682861328
+          ],
+          "table_id": "p46-aligned",
+          "row_index": 6,
+          "dataset_locator": null
+        },
+        "heading": "CONSOLIDATED STATEMENTS OF OPERATIONS. USD; scale 1000000.",
+        "cells": [
+          "Operating income",
+          "5,707",
+          "3,848",
+          "8,946"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "ocr",
+          "engine": "pymupdf-1.28.2/tesseract",
+          "language": "eng",
+          "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+          "dpi": 300,
+          "verification_dpi": 400,
+          "validation": "dual_pass_agreement"
+        }
+      },
+      "source": {
+        "document_id": "c03c42da6cff08d9ce3f76ce",
+        "title": "target-2023",
+        "company": "Target",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "c24cc99baecb31b3567b60c117a68a3e039299351b8bf17cf4846b9aa059fa5c",
+        "source_url": "https://corporate.target.com/getmedia/eba4c76f-a33f-4f4c-9dce-683e907ac4e1/2023-Annual-Report-Target-Corporation.pdf",
+        "source_type": "pdf",
+        "page_count": 82,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    },
+    {
+      "fact": {
+        "fact_id": "7dfa1e37a861c7a7eb23a0a5:c1",
+        "evidence_id": "7dfa1e37a861c7a7eb23a0a5",
+        "metric": "Total revenue",
+        "raw": "107,412",
+        "value": "107412",
+        "year": 2023,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 1
+      },
+      "evidence": {
+        "evidence_id": "7dfa1e37a861c7a7eb23a0a5",
+        "document_id": "c03c42da6cff08d9ce3f76ce",
+        "kind": "table_row",
+        "text": "Total revenue: 2023 = 107,412; 2022 = 109,120; 2021 = 106,005",
+        "location": {
+          "pdf_page": 46,
+          "printed_page": "40",
+          "bbox": [
+            52.32000732421875,
+            109.44000244140625,
+            557.9761352539062,
+            118.08865356445312
+          ],
+          "table_id": "p46-aligned",
+          "row_index": 2,
+          "dataset_locator": null
+        },
+        "heading": "CONSOLIDATED STATEMENTS OF OPERATIONS. USD; scale 1000000.",
+        "cells": [
+          "Total revenue",
+          "107,412",
+          "109,120",
+          "106,005"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "ocr",
+          "engine": "pymupdf-1.28.2/tesseract",
+          "language": "eng",
+          "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+          "dpi": 300,
+          "verification_dpi": 400,
+          "validation": "dual_pass_agreement"
+        }
+      },
+      "source": {
+        "document_id": "c03c42da6cff08d9ce3f76ce",
+        "title": "target-2023",
+        "company": "Target",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "c24cc99baecb31b3567b60c117a68a3e039299351b8bf17cf4846b9aa059fa5c",
+        "source_url": "https://corporate.target.com/getmedia/eba4c76f-a33f-4f4c-9dce-683e907ac4e1/2023-Annual-Report-Target-Corporation.pdf",
+        "source_type": "pdf",
+        "page_count": 82,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    },
+    {
+      "fact": {
+        "fact_id": "7dfa1e37a861c7a7eb23a0a5:c2",
+        "evidence_id": "7dfa1e37a861c7a7eb23a0a5",
+        "metric": "Total revenue",
+        "raw": "109,120",
+        "value": "109120",
+        "year": 2022,
+        "unit": "money",
+        "currency": "USD",
+        "scale": "1000000",
+        "scope": "consolidated_income_statement",
+        "column_index": 2
+      },
+      "evidence": {
+        "evidence_id": "7dfa1e37a861c7a7eb23a0a5",
+        "document_id": "c03c42da6cff08d9ce3f76ce",
+        "kind": "table_row",
+        "text": "Total revenue: 2023 = 107,412; 2022 = 109,120; 2021 = 106,005",
+        "location": {
+          "pdf_page": 46,
+          "printed_page": "40",
+          "bbox": [
+            52.32000732421875,
+            109.44000244140625,
+            557.9761352539062,
+            118.08865356445312
+          ],
+          "table_id": "p46-aligned",
+          "row_index": 2,
+          "dataset_locator": null
+        },
+        "heading": "CONSOLIDATED STATEMENTS OF OPERATIONS. USD; scale 1000000.",
+        "cells": [
+          "Total revenue",
+          "107,412",
+          "109,120",
+          "106,005"
+        ],
+        "headers": [
+          "Metric",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        "extraction": {
+          "method": "ocr",
+          "engine": "pymupdf-1.28.2/tesseract",
+          "language": "eng",
+          "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+          "dpi": 300,
+          "verification_dpi": 400,
+          "validation": "dual_pass_agreement"
+        }
+      },
+      "source": {
+        "document_id": "c03c42da6cff08d9ce3f76ce",
+        "title": "target-2023",
+        "company": "Target",
+        "report_year": 2023,
+        "currency": "USD",
+        "sha256": "c24cc99baecb31b3567b60c117a68a3e039299351b8bf17cf4846b9aa059fa5c",
+        "source_url": "https://corporate.target.com/getmedia/eba4c76f-a33f-4f4c-9dce-683e907ac4e1/2023-Annual-Report-Target-Corporation.pdf",
+        "source_type": "pdf",
+        "page_count": 82,
+        "parser_version": "pdf-v1.4",
+        "extraction_profile": "{\"cache_version\": \"ocr-page-v1\", \"dpi\": 300, \"engine\": \"pymupdf-1.28.2/tesseract\", \"language\": \"eng\", \"max_pages\": 100, \"max_pixels\": 40000000, \"mode\": \"auto\", \"model_sha256\": \"7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2\", \"verification_dpi\": 400}"
+      }
+    }
+  ],
+  "retrieved": [
+    {
+      "evidence_id": "0e43ddef11b3a0aff1971156",
+      "score": 0.01639344262295082,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "7dfa1e37a861c7a7eb23a0a5",
+      "score": 0.01639344262295082,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "8c9c42efcd2bca117b24c299",
+      "score": 0.016129032258064516,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "9f91d628866473f51bea89ee",
+      "score": 0.016129032258064516,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "95b0b748fa5a618a7ba5a06e",
+      "score": 0.015873015873015872,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "9d3a6d71f7e48729d4a21e2d",
+      "score": 0.015873015873015872,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "162227d87cc8c23623bf81e1",
+      "score": 0.015625,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "1792964cda003e96e4d76c05",
+      "score": 0.015625,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "8797bf268ecc96fb7afa31ed",
+      "score": 0.015384615384615385,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "8d5af44a8c3069b09b773468",
+      "score": 0.015384615384615385,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "21e3fd4716b024ad25efdb70",
+      "score": 0.015151515151515152,
+      "method": "bm25:query_fusion"
+    },
+    {
+      "evidence_id": "949dba8f43c95911d92b58c3",
+      "score": 0.015151515151515152,
+      "method": "bm25:query_fusion"
+    }
+  ],
+  "corpus_fingerprint": "da5e9feb397ac2b02e2e17dacf45fb3c2f9c5ae8ababf803ccc307cb3e690c1f",
+  "planner": "deterministic-v1",
+  "timings_ms": {
+    "retrieval": 4.045457999836799,
+    "planning": 0.13479200015353854,
+    "validation_and_calculation": 0.42429100017216115,
+    "total": 4.739207999818973
+  },
+  "usage": {},
+  "limitations": [
+    "Rounded display: 2 decimals; calculations retain Decimal precision.",
+    "The selected report defines the company and accounting version.",
+    "OCR figures agreed at two resolutions; shared recognition errors remain possible. Review the cited page."
+  ]
+}

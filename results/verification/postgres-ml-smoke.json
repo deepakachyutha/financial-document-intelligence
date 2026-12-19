@@ -1,0 +1,27 @@
+{
+  "fingerprint": "f36ae08eeb4b58489f8a12ac12231286ed1e709f2227d07b204df72ab5af0c19",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2@233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "evidence_count": 1643,
+  "results": {
+    "dense": {
+      "status": "answered",
+      "message": "FY2023 operating margin: 41.77 percent; FY2022 operating margin: 42.06 percent; Margin change FY2022 to FY2023: -0.28 percentage points",
+      "elapsed_ms": 509.0008749975823,
+      "citations": 4
+    },
+    "hybrid": {
+      "status": "answered",
+      "message": "FY2023 operating margin: 41.77 percent; FY2022 operating margin: 42.06 percent; Margin change FY2022 to FY2023: -0.28 percentage points",
+      "elapsed_ms": 511.04345798376016,
+      "citations": 4
+    },
+    "hybrid_rerank": {
+      "status": "answered",
+      "message": "FY2023 operating margin: 41.77 percent; FY2022 operating margin: 42.06 percent; Margin change FY2022 to FY2023: -0.28 percentage points",
+      "elapsed_ms": 1128.0541660089511,
+      "citations": 4
+    }
+  },
+  "scope": "Real Microsoft corpus, transformer embeddings, PostgreSQL/pgvector exact search, deterministic planner. Development smoke test only."
+}

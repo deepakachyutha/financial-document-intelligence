@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ledger / Financial Document Intelligence</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header>
+<div class="brand">ledger<span>.</span>
+</div>
+<div class="badge" id="mode">Connecting</div>
+</header>
+<main>
+<div class="eyebrow">Financial document intelligence</div>
+<h1>Every answer starts with evidence.</h1>
+<p class="intro">Ask about a financial report. Inspect the source figures, follow the calculation, and open the exact page behind the answer.</p>
+<div class="layout">
+<section>
+<div class="card">
+<h2>Ask your report</h2>
+<form id="question-form">
+<div class="controls">
+<div>
+<label for="document">REPORT</label>
+<select id="document">
+</select>
+</div>
+<div>
+<label for="retrieval">EVIDENCE SEARCH</label>
+<select id="retrieval">
+<option value="bm25">Keyword · BM25</option>
+<option value="dense">Semantic · vectors</option>
+<option value="hybrid">Hybrid</option>
+<option value="hybrid_rerank">Hybrid + reranking</option>
+</select>
+</div>
+</div>
+<label for="question">YOUR QUESTION</label>
+<textarea id="question" required minlength="5" maxlength="2000">What was Microsoft's operating margin in 2023, how did it change from 2022, and what financial statement figures support that calculation?</textarea>
+<button type="button" class="example" id="example">Try: revenue growth from 2022 to 2023</button>
+<div>
+<button id="submit" type="submit">Find a supported answer →</button>
+</div>
+<p class="hint" id="planner-hint">Loading available capabilities…</p>
+</form>
+</div>
+<div class="card" aria-live="polite" id="answer">
+<h2>Answer & calculation</h2>
+<p class="empty">Your result will include the formula and each cited input.</p>
+</div>
+</section>
+<aside>
+<div class="card">
+<div class="eyebrow">Source library</div>
+<div id="library" class="metrics">
+</div>
+<p class="hint">PDF page numbers and printed page labels are preserved separately.</p>
+</div>
+<div class="card">
+<h2>Supporting figures</h2>
+<div id="citations" class="empty">Evidence will appear here after a supported answer.</div>
+</div>
+</aside>
+</div>
+<footer>Research demonstrator · Calculations run in Python · Unsupported questions receive an explicit explanation</footer>
+</main>
+<script src="/static/app.js" defer>
+</script>
+</body>
+</html>

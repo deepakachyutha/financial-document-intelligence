@@ -1,0 +1,114 @@
+{
+  "Apple": {
+    "page": 31,
+    "printed": "28",
+    "revenue": [
+      "Total net sales",
+      [
+        383285,
+        394328,
+        365817
+      ]
+    ],
+    "operating": [
+      "Operating income",
+      [
+        114301,
+        119437,
+        108949
+      ]
+    ],
+    "net": [
+      "Net income",
+      [
+        96995,
+        99803,
+        94680
+      ]
+    ]
+  },
+  "NVIDIA": {
+    "page": 135,
+    "printed": "46",
+    "revenue": [
+      "Revenue",
+      [
+        26974,
+        26914,
+        16675
+      ]
+    ],
+    "operating": [
+      "Income from operations",
+      [
+        4224,
+        10041,
+        4532
+      ]
+    ],
+    "net": [
+      "Net income",
+      [
+        4368,
+        9752,
+        4332
+      ]
+    ]
+  },
+  "Coca-Cola": {
+    "page": 63,
+    "printed": "61",
+    "revenue": [
+      "Net Operating Revenues",
+      [
+        45754,
+        43004,
+        38655
+      ]
+    ],
+    "operating": [
+      "Operating Income",
+      [
+        11311,
+        10909,
+        10308
+      ]
+    ],
+    "net": [
+      "Consolidated Net Income",
+      [
+        10703,
+        9571,
+        9804
+      ]
+    ]
+  },
+  "Walmart": {
+    "page": 56,
+    "printed": "54",
+    "revenue": [
+      "Total revenues",
+      [
+        611289,
+        572754,
+        559151
+      ]
+    ],
+    "operating": [
+      "Operating income",
+      [
+        20428,
+        25942,
+        22548
+      ]
+    ],
+    "net": [
+      "Consolidated net income",
+      [
+        11292,
+        13940,
+        13706
+      ]
+    ]
+  }
+}

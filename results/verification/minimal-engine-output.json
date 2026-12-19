@@ -1,0 +1,47 @@
+{
+  "current": {
+    "status": "answered",
+    "year": 2023,
+    "value": "40.0",
+    "unit": "percent",
+    "formula": "(40000000 / 100000000) * 100",
+    "citations": [
+      {
+        "fact_id": "income_2023",
+        "source": "example-report",
+        "page": 10
+      },
+      {
+        "fact_id": "revenue_2023",
+        "source": "example-report",
+        "page": 10
+      }
+    ]
+  },
+  "previous": {
+    "status": "answered",
+    "year": 2022,
+    "value": "30.0",
+    "unit": "percent",
+    "formula": "(30000000 / 100000000) * 100",
+    "citations": [
+      {
+        "fact_id": "income_2022",
+        "source": "example-report",
+        "page": 10
+      },
+      {
+        "fact_id": "revenue_2022",
+        "source": "example-report",
+        "page": 10
+      }
+    ]
+  },
+  "change_percentage_points": "10.0",
+  "missing_evidence": {
+    "status": "insufficient_evidence"
+  },
+  "wrong_period": {
+    "status": "incompatible_operands"
+  }
+}

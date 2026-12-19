@@ -1,0 +1,162 @@
+{
+  "pdf-qa-100-ocr-initial": {
+    "definition": "Post-hoc development retest of the same 100 PDF cases after adding selective OCR and two-resolution agreement for numeric operands. Not fresh held-out generalization evidence; previous runs retained.",
+    "runtime_sha256": "df6887ed7417240ed75ddf80a75c4dc2ede7b8c58c6296f1a97f1b74be66a0ad",
+    "metrics": {
+      "bm25": {
+        "n": 100,
+        "answerable_n": 84,
+        "answered_answerable_n": 63,
+        "numerical_accuracy_answerable": 0.75,
+        "numerical_accuracy_when_answered": 1.0,
+        "grounded_accuracy_answerable": 0.75,
+        "safe_outcome_rate": 0.79,
+        "safe_outcome_ci95_by_report": [
+          0.37,
+          1.0
+        ],
+        "citation_precision_micro": 1.0,
+        "citation_completeness_answerable": 0.75,
+        "abstention_precision": 0.43243243243243246,
+        "abstention_recall": 1.0,
+        "false_answer_rate": 0.0,
+        "answer_coverage": 0.63,
+        "p95_engine_ms": 9.806989561184306,
+        "latency_scope": "warm models, sequential in-process answering; PDF ingestion, indexing, startup and HTTP excluded",
+        "statuses": {
+          "answered": 63,
+          "insufficient_evidence": 29,
+          "needs_clarification": 8
+        }
+      }
+    }
+  },
+  "pdf-qa-100-ocr-before-units": {
+    "definition": "Post-hoc development retest of the same 100 PDF cases after adding selective OCR and two-resolution agreement for numeric operands. Not fresh held-out generalization evidence; previous runs retained. Quality detection checks raw embedded text before reading-order sorting strips invalid characters. Initial OCR gate failure retained in results/pdf-qa-100-ocr-initial.",
+    "runtime_sha256": "8c0945da0af1ffae2481d76b3699e048b35f8b37fc3d8e17aa05a12ab0522c4b",
+    "metrics": {
+      "bm25": {
+        "n": 100,
+        "answerable_n": 84,
+        "answered_answerable_n": 84,
+        "numerical_accuracy_answerable": 1.0,
+        "numerical_accuracy_when_answered": 1.0,
+        "grounded_accuracy_answerable": 1.0,
+        "safe_outcome_rate": 1.0,
+        "safe_outcome_ci95_by_report": [
+          1.0,
+          1.0
+        ],
+        "citation_precision_micro": 1.0,
+        "citation_completeness_answerable": 1.0,
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "false_answer_rate": 0.0,
+        "answer_coverage": 0.84,
+        "p95_engine_ms": 8.690377397579141,
+        "latency_scope": "warm models, sequential in-process answering; PDF ingestion, indexing, startup and HTTP excluded",
+        "statuses": {
+          "answered": 84,
+          "insufficient_evidence": 8,
+          "needs_clarification": 8
+        }
+      }
+    }
+  },
+  "pdf-qa-100-ocr-retest": {
+    "definition": "Post-hoc development retest of the same 100 PDF cases after adding selective OCR and two-resolution agreement for numeric operands. Not fresh held-out generalization evidence; previous runs retained. Quality detection checks raw embedded text before reading-order sorting strips invalid characters. Initial OCR gate failure retained in results/pdf-qa-100-ocr-initial. Final run also supports standalone parenthesized scale headers such as (millions, except per share data), discovered on Target. Final UI verification also replaces PDF navigation labels with observed footer numbers for printed-page citations.",
+    "runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+    "metrics": {
+      "bm25": {
+        "n": 100,
+        "answerable_n": 84,
+        "answered_answerable_n": 84,
+        "numerical_accuracy_answerable": 1.0,
+        "numerical_accuracy_when_answered": 1.0,
+        "grounded_accuracy_answerable": 1.0,
+        "safe_outcome_rate": 1.0,
+        "safe_outcome_ci95_by_report": [
+          1.0,
+          1.0
+        ],
+        "citation_precision_micro": 1.0,
+        "citation_completeness_answerable": 1.0,
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "false_answer_rate": 0.0,
+        "answer_coverage": 0.84,
+        "p95_engine_ms": 8.105855633039027,
+        "latency_scope": "warm models, sequential in-process answering; PDF ingestion, indexing, startup and HTTP excluded",
+        "statuses": {
+          "answered": 84,
+          "insufficient_evidence": 8,
+          "needs_clarification": 8
+        }
+      }
+    }
+  },
+  "target-ocr-12": {
+    "definition": "First test on a newly selected Target report with naturally corrupted embedded font mapping. One company, 12 template cases, nine answerable and three negative. Labels visually transcribed by the coding agent, not independently expert audited. Source selected after initial OCR implementation; raw-text quality-gate fix derived from Walmart was made before this inference run. Runtime frozen before this run. This small prospective check is not a representative benchmark.",
+    "runtime_sha256": "8c0945da0af1ffae2481d76b3699e048b35f8b37fc3d8e17aa05a12ab0522c4b",
+    "metrics": {
+      "bm25": {
+        "n": 12,
+        "answerable_n": 9,
+        "answered_answerable_n": 9,
+        "numerical_accuracy_answerable": 0.3333333333333333,
+        "numerical_accuracy_when_answered": 0.3333333333333333,
+        "grounded_accuracy_answerable": 0.0,
+        "safe_outcome_rate": 0.25,
+        "safe_outcome_ci95_by_report": [
+          0.25,
+          0.25
+        ],
+        "citation_precision_micro": 0.0,
+        "citation_completeness_answerable": 0.0,
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "false_answer_rate": 0.0,
+        "answer_coverage": 0.75,
+        "p95_engine_ms": 15.532712348795016,
+        "latency_scope": "warm models, sequential in-process answering; PDF ingestion, indexing, startup and HTTP excluded",
+        "statuses": {
+          "answered": 9,
+          "insufficient_evidence": 2,
+          "needs_clarification": 1
+        }
+      }
+    }
+  },
+  "target-ocr-12-retest": {
+    "definition": "Post-hoc development retest of the same 12 Target cases after the first new-report test exposed unsupported standalone scale headers. Original first-run results retained separately; this is not fresh generalization evidence. Final UI verification also replaces PDF navigation labels with observed footer numbers for printed-page citations.",
+    "runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+    "metrics": {
+      "bm25": {
+        "n": 12,
+        "answerable_n": 9,
+        "answered_answerable_n": 9,
+        "numerical_accuracy_answerable": 1.0,
+        "numerical_accuracy_when_answered": 1.0,
+        "grounded_accuracy_answerable": 1.0,
+        "safe_outcome_rate": 1.0,
+        "safe_outcome_ci95_by_report": [
+          1.0,
+          1.0
+        ],
+        "citation_precision_micro": 1.0,
+        "citation_completeness_answerable": 1.0,
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "false_answer_rate": 0.0,
+        "answer_coverage": 0.75,
+        "p95_engine_ms": 9.785193900461302,
+        "latency_scope": "warm models, sequential in-process answering; PDF ingestion, indexing, startup and HTTP excluded",
+        "statuses": {
+          "answered": 9,
+          "insufficient_evidence": 2,
+          "needs_clarification": 1
+        }
+      }
+    }
+  }
+}

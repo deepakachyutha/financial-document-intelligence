@@ -1,0 +1,7 @@
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+Found 1 error (1 fixed, 0 remaining).
+1 file reformatted
+{'valid_draft_labels': 100, 'independently_approved': 0, 'release_gate': 'closed_as_expected'}

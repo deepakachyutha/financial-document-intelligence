@@ -1,0 +1,6 @@
+{
+  "experiment_sha256": "c29329d3f9bb275b1b7b93edbe4addcfb5580796e7e557fb04c5707626658cd2",
+  "archive_sha256": "7addc8bccca6e823ed3df07eb58892913793d776550ff22e7426273909591616",
+  "inference_runtime_sha256": "8dcc49b7a5f09f91efcbeb88a29a6c63606db3d4b94d216be9918af8c4080d72",
+  "status": "Prepared and mock-tested only; zero live model calls. Prior freeze retained separately."
+}
