@@ -108,6 +108,10 @@ finintel serve
 
 `docker compose up -d --build --wait api` runs the API with the JSON demo corpus in the mounted `data/` directory. Prepare that corpus first. The Compose defaults are for local development, bind published ports to loopback, and do not expose the application publicly. All 93 tests pass inside Docker, including OCR and PostgreSQL integration, plus HTTP checks with JSON and PostgreSQL storage. On macOS, bind-mounting a project stored in the Documents folder caused read errors during testing; see [deployment validation](docker-validation.md) for the scope, optional ML dependencies and the workaround.
 
+## Host the demo
+
+The Docker image includes a prebuilt index of Microsoft's 2023 report (see `deploy/`) and downloads the original PDF at build time, so a hosted copy answers questions with no extra setup. The live demo runs on Render's free plan: create a Web Service from this repository, choose Docker and the Free instance type, and leave the defaults. The server listens on the `PORT` variable that the host provides. Do not add an `OPENAI_API_KEY` to a public deployment; the built-in planner needs no key.
+
 ## Optional LLM planner
 
 The LLM planner is optional and uses OpenAI's paid API. The default demo needs no key.

@@ -2,6 +2,8 @@
 
 Ask questions about company annual reports and get answers you can check. Every number comes from a cited page in the original PDF, and every calculation runs in Python, not inside a language model.
 
+**Live demo:** <https://financial-document-intelligence-wgbj.onrender.com> (free hosting, so the first visit can take about a minute while the server wakes up)
+
 ![Demo interface showing Microsoft's 2023 operating margin, its formula and the supporting figures with links to the source page](results/demo/interface.jpg)
 
 ## Weblink
